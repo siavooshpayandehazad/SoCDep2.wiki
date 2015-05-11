@@ -1,1 +1,1 @@
-Welcome to the ScheduleAndDepend wiki!
+Welcome to the Schedule And Depend wiki!
