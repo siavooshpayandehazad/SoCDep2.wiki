@@ -29,3 +29,63 @@ Welcome to the Schedule And Depend wiki!
 * Calculates Network partitioning based on NoCDepend methodology
 * Generates GSNoC simulator readable traffic files…
 * Provides heavy logging for debugging
+
+##Project Directory Map:##
+
+ScheduleAndDepend
+ |
+ |------ArchGraphUtilities
+ |          |
+ |          |------- AG_Functions
+ |          |------- Arch_Graph_Reports
+ |          |------- AG_Test
+ |
+ |------Clusterer
+ |          |
+ |          |------- Clustering
+ |          |------- Clustering_Functions
+ |          |------- Clustering_Test
+ |
+ |------Generated_Files
+ |------GraphDrawings
+ |------LOGS
+ |------Mapper
+ |          |
+ |          |------------------- Mapping_Heuristics
+ |          |                           |
+ |          |                           |------- GeneticsAlgorithm
+ |          |                           |------- Local_Search
+ |          |----- Mapping              |------- SimpleGreedy
+ |          |----- Mapping_Functions    |------- SimulatedAnnealing
+ |
+ |------RoutingAlgorithms
+ |          |
+ |          |----- Calculate_Reachability
+ |          |----- ReachabilityReports
+ |          |----- Routing
+ |          |----- Reachability_Test
+ |
+ |------Scheduler
+ |          |
+ |          |----- Scheduler
+ |          |----- Scheduling_Functions
+ |          |----- Scheduling_Reports
+ |          |----- TrafficTableGenerator
+ |
+ |------SystmHealthMonitoring
+ |          |
+ |          |----- SystemHealthMonitor
+ |
+ |------TaskGraphUtilities
+ |          |
+ |          |----- Task_Graph_Reports
+ |          |----- TG_Functions
+ |
+ |------UserInputs
+ |          |
+ |          |----- RoutingFile
+ |
+ |-- Config
+ |-- Logger
+ |-- Main
+ |-- misc
