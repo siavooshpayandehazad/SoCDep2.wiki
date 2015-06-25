@@ -5,7 +5,11 @@ Each node has the following attributes:
 * Scheduling:  is a dictionary of allocated times for tasks
 * Utilization: is an integer that keeps sum of execution time of tasks scheduled on the node, This does not include the slack inserted for each task since the PE is idle
 * Unreachable: is a dictionary which keeps the unreachable areas for each port in an entry as a list of rectangles 
-* Region: string showing the region of the node (can be 'H': high critical, 'L': low critical, 'GH': gate to high critical, 'GNH': gate to non critical region)
+* Region: string showing the region of the node:
+   * 'H': high critical, 
+   * 'L': low critical, 
+   * 'GH': gate to high critical, 
+   * 'GNH': gate to non critical region)
 
 Each directed edge is a tuple of (v,u), where v is the source and u is the sink node. Each link has the following attributes: 
 * Port:  a pair of ports that shows which port of source node is connected to which port of destination node
