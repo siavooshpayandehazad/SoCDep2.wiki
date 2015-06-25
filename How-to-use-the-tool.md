@@ -6,4 +6,4 @@
 
 ***
 
-Set the configuration in Config file under ConfigAndPackages directory and run main.py
+Set the configuration in [Config](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Config) file under ConfigAndPackages directory and run main.py
