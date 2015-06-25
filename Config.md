@@ -6,9 +6,9 @@
 
 ***
 ### AG  Config
-* AG_Type:
+* AG_Type: Defines how the tool should generate AG, the choices are: 'Generic','Manual'
 * VirtualChannelNum: is not implemented yet
-* NetworkTopology 
+* NetworkTopology: Defines network topology. Available topologies are: 2DTorus, 2DMesh, 2DLine, 2DRing
 * Network_X_Size: dimension of the network in X coordinate
 * Network_Y_Size: dimension of the network in Y coordinate
 * Network_Z_Size: 3D is not implemented yet
@@ -22,15 +22,27 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 
 ***
 ### Routing  Config
+* UsedTurnModel: Defines the turn model that system is using 
+* RoutingFilePath: path to the routing file
+* SetRoutingFromFile: a boolean, if True, tool uses routing file for setting up the Routing Graph and System Health Map
 
 ***
 ### SHM  Config
+* NumberOfRects: Defines number or rectangles stored per router output for reachability calculation
+* ListOfBrokenLinks: A list of links that user would like to break as initial defects of the system
+* ListOfBrokenPEs: A list of PEs that user would like to break as initial defects of the system
+* ListOfBrokenTurns: A dictionary of Turns that user would like to break as initial defects of the system
+* ListOfAgedPEs: A dictionary of PEs that user would like to speed down at the beginning 
 
 ***
 ### Clustering Config
+ClusteringIteration: The number of iterations for clustering local search algorithm
 
 ***
 ### Mapping Config
+* Mapping_Function: The mapping algorithm to be used by the system, the choices are: 'MinMin', 'MaxMin', 'MinExecutionTime', 'MinimumCompletionTime', 'LocalSearch', 'IterativeLocalSearch'
+* LocalSearchIterations: Number of iterations for local search mapping (used in LocalSearch and IterativeLocalSearch mappings)
+* IterativeLocalSearchIterations: Number of times the system runs the local search. 
 
 ***
 ### Scheduling Config
