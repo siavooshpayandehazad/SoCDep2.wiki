@@ -20,7 +20,7 @@ Edges in task graph are representing communication between tasks which have the 
 
 
 ***
-### Available Functions:
+### Available Functions
 * GenerateManualTG:
 * GenerateRandomTG:
 * GenerateRandomIndependentTG:
@@ -30,10 +30,10 @@ Edges in task graph are representing communication between tasks which have the 
 * CalculateMaxDistance: 
 
 ***
-### Available Tests: (this is still under TG_Functions)
+### Available Tests
 * CheckAcyclic
 
 ***
-### Available Reports:
+### Available Reports
 * ReportTaskGraph
 * DrawTaskGraph
