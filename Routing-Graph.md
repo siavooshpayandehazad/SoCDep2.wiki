@@ -1,5 +1,21 @@
-Routing Graph
+All the links that go inside the router are called "I" and all the links that goes out of the router are called "O". In the figure below you see a simple diagram of the router ports with their naming.
+```python
+                    N-out  N-in
+               _______|____|______ 
+              |       O    I      |  
+              |                  O|----> E out 
+  W in ---->  |I                  | 
+              |                  I|<---- E in 
+              |                   |
+  W out <---- |O                  |
+              |                 O/
+              |_____I___O______I/
+                    |   |
+                  S-out S-in
+```
+the turns should be named with port 2 port naming convention. As an example E2N is a turn that connects input of East port of the router to output of North port
 
+**Acknowledgement:** The Routing Graph is based on the idea from Thilo Kogge's Bachelor's Thesis: "Graph-based Methods for Property Evaluation of On-Chip Routing Algorithms and Implementation of a scalable Network-on-Chip Dependability Layer"
 ***
 
 ### How To generate RoutingFile.txt:
