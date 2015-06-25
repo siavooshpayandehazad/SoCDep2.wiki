@@ -1,4 +1,4 @@
-Task Graph (TG) is a directed acyclic graph implemented using networkx library(see https://networkx.github.io/).
+Task Graph (TG) is a directed acyclic graph implemented using networkx library (see https://networkx.github.io/).
 
 Nodes in task graph are representing tasks which have the following attributes:
 * WCET: Worst Case Execution Time (or in case of soft real time tasks just execution time)
@@ -21,19 +21,19 @@ Edges in task graph are representing communication between tasks which have the 
 
 ***
 ### Available Functions
-* GenerateManualTG:
-* GenerateRandomTG:
-* GenerateRandomIndependentTG:
-* FindSourceNodes: 
+* GenerateManualTG: Generates TG from lists specified by user in Config file
+* GenerateRandomTG: Generates Random dependent TG based on user specification in Config file
+* GenerateRandomIndependentTG: Generates Random independent TG based on user specification in Config file
+* FindSourceNodes: Takes a task graph and returns a list of source nodes
 * AssignDistance: 
-* GenerateTG: 
+* GenerateTG: calls GenerateManualTG, GenerateRandomTG or GenerateRandomIndependentTG based on user specifications in Config file
 * CalculateMaxDistance: 
 
 ***
 ### Available Tests
-* CheckAcyclic
+* CheckAcyclic: Checks if there is a cycle in TG and if so, throws an exception error
 
 ***
 ### Available Reports
-* ReportTaskGraph
-* DrawTaskGraph
+* ReportTaskGraph: reports TG in text format
+* DrawTaskGraph: Draws TG using matplotlib's pyplot
