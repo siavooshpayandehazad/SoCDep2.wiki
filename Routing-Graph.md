@@ -8,12 +8,12 @@ All the links that go inside the router are called "I" and all the links that go
               |                  I|<---- E in 
               |                   |
   W out <---- |O                  |
-              |                 O/
-              |_____I___O______I/
+              |                 O/ L-out
+              |_____I___O______I/ L-in
                     |   |
                   S-out S-in
 ```
-the turns should be named with port 2 port naming convention. As an example E2N is a turn that connects input of East port of the router to output of North port
+Turns should be named with port 2 port naming convention. As an example E2N is a turn that connects input of East port of the router to output of North port
 
 **Acknowledgement:** The Routing Graph is based on the idea from Thilo Kogge's Bachelor's Thesis: "Graph-based Methods for Property Evaluation of On-Chip Routing Algorithms and Implementation of a scalable Network-on-Chip Dependability Layer"
 ***
@@ -35,4 +35,4 @@ And then the user can push the turns for each router by the following structure:
 
 These would be the allowed turns on router 0. The path to file should be specified in Config file by setting RoutingFilePath properly.
 
-**Important note:** If the user doesnt specify the turns for a router, the router can NOT route in any direction.
+**Important note:** If the user doesn't specify the turns for a router, the router can NOT route any turn and only strait paths would be available and also paths from inputs to local.
