@@ -36,3 +36,19 @@ And then the user can push the turns for each router by the following structure:
 These would be the allowed turns on router 0. The path to file should be specified in Config file by setting RoutingFilePath properly.
 
 **Important note:** If the user doesn't specify the turns for a router, the router can NOT route any turn and only strait paths would be available and also paths from inputs to local.
+
+
+***
+###Available Functions
+* GenerateNoCRouteGraph:
+* GenerateNoCRouteGraphFromFile: 
+* ReportTurnModel:
+* UpdateNoCRouteGraph:
+* FindRouteInRouteGraph:
+
+***
+###Available Tests
+
+***
+###Available Reports
+* DrawRG:
