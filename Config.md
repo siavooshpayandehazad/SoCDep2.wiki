@@ -1,8 +1,26 @@
 ### Program  Config
 * ProgramRunTime: Defines how long the program should run (in seconds) after the system is set up. This setting along with the MTBF, would define roughly how many faults you will receive during run time 
+* DebugInfo: enables basic info reporting on console  
+* DebugDetails: enables detailed report in the console  
+* LoGDirectory: sets the path to logging directory
 
 ***
 ### TG  Config
+* TG_Type: user can decide how to generate TG, choices are RandomIndependent, RandomDependent or Manual
+
+For Random TG_Type (either RandomIndependent or RandomDependent):
+* NumberOfTasks: Number of Tasks in TG
+* NumberOfEdges: Number of dependencies between tasks in TG
+* WCET_Range: tasks WCET or execution time range
+* EdgeWeightRange: range of communication weight between tasks
+* Release_Range: task release time range
+
+The following is only for Manual TG_Type:
+* Task_List 
+* Task_WCET_List 
+* Task_Criticality_List 
+* TG_Edge_List 
+* TG_Edge_Weight 
 
 ***
 ### AG  Config
