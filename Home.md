@@ -16,11 +16,7 @@ Schedule and Depend has the following features:
 * [Routing Graphs](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph): Supports any turn model based routing algorithm, routers can be programmed individually by user
 * Reachability: Supports reach-ability calculations based on NoCDepend methodology (for
   deterministic and adaptive, minimal and non minimal path routing algorithms). Also supports reach-ability calculation for network partitioning based on NoCDepend Methodology and routing based on the reachability calculations for partitioned network.
-* [Visualizations](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Visualizations): The tool generates visualizations of: 
-    * TG, AG, CTG, Scheduling, RG,
-    * Distribution of number of tasks mapped on nodes
-    * Distribution of network nodes utilization
-    * Placement of tasks on network tiles
+* [Visualizations](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Visualizations): The tool generates visualizations of graphs made during the process and mapping and scheduling results
 * Generates GSNoC simulator readable traffic files
 * Provides heavy logging for debugging
 
