@@ -17,3 +17,23 @@ Edges in task graph are representing communication between tasks which have the 
 * Criticality: Criticality of the communication. an edge would be considered critical if source and destination are both critical or one of them is gate way and the other is critical. Note that edges do not have 'GH', and 'GNH' levels.
 * Link: Network Link ID where this edge is mapped on
 * ComWeight: Communication weight between two tasks in terms of flits
+
+
+***
+### Available Functions:
+* GenerateManualTG:
+* GenerateRandomTG:
+* GenerateRandomIndependentTG:
+* FindSourceNodes: 
+* AssignDistance: 
+* GenerateTG: 
+* CalculateMaxDistance: 
+
+***
+### Available Tests: (this is still under TG_Functions)
+* CheckAcyclic
+
+***
+### Available Reports:
+* ReportTaskGraph
+* DrawTaskGraph
