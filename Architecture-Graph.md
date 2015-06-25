@@ -11,3 +11,28 @@ Each directed edge is a tuple of (v,u), where v is the source and u is the sink 
 * Port:  a pair of ports that shows which port of source node is connected to which port of destination node
 * MappedTasks: list of Task Graph(TG) edges that have been mapped on the link
 * Scheduling: is a dictionary of allocated times for mapped TG edges
+
+
+***
+### Available Functions:
+* GenerateManualAG:  Generates AG from lists specified by user
+* GenerateGenericTopologyAG: Generates generic topologies. At the moment supported topologies are:
+   * Ring,
+   * Line, 
+   * 2D Mesh 
+   * 2D Torus
+* GenerateAG: calls GenerateManualAG or GenerateGenericTopologyAG based on user preference
+* UpdateAGRegions: Updates the Region field in AG node attributes from following lists in Config file:
+   * CriticalRegionNodes Sets the Region to 'H' for the nodes in this list
+   * GateToCritical: Sets the Region to 'GH' for the nodes in this list
+   * GateToNonCritical: Sets the Region to 'GNH' for the nodes in this list
+* ReturnNodeLocation: Takes Node's ID as an integer and returns Cartesian location of the node in (x,y,z) format
+* ReturnNodeNumber: Takes a Cartesian location of the node in the format of (x,y,z) and returns Node's ID
+
+***
+###Available Tests 
+* AG_Test: Provides some basic tests for ReturnNodeLocation and ReturnNodeNumber functions
+
+***
+### Available Reports
+* DrawArchGraph: Draws AG using matplotlib's pyplot
