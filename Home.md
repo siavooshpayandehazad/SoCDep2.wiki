@@ -6,8 +6,4 @@ This project is using GNU GENERAL PUBLIC LICENSE Version 2. enjoy.
 
 ***
 
-Python version: 2.6.9
-
-Libraries needed:
-* networkx:     https://networkx.github.io/
-* matplotlib:   http://matplotlib.org/
+To set up the tool, please check: [User Manual](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/How-to-use-the-tool) page.
