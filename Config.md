@@ -40,7 +40,7 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 
 ***
 ### Routing  Config
-* UsedTurnModel: Defines the turn model that system is using 
+* UsedTurnModel: Defines the turn model that system is using. User can use one of the turn models from [package file](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Package-File) or insert it manually. 
 * RoutingFilePath: path to the routing file
 * SetRoutingFromFile: a boolean, if True, tool uses routing file for setting up the Routing Graph and System Health Map
 
