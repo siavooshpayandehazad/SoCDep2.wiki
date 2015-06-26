@@ -1,6 +1,11 @@
 This file contains some data that config file referes to. 
 
+
+***
 ### Turn Model Sets
+These are pre-defined sets of turn model that the user can use in the config file. The main poit in defining these turn model is that a turn is defined by the ports inside the router that are being used.
+so N2E turn is the turn that connects the north input of the router to east output prot (&#8627;).
+
 * FULL_TurnModel: 
 This turn model contains  following 4 clockwise (&#10227;) turns (W2N,N2E,E2S,S2W) and 4 counter-clockwise (&#10226;) turns (E2N, N2W, W2S, S2E).
 
