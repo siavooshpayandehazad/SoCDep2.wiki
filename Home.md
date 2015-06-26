@@ -1,4 +1,6 @@
-Welcome to the Schedule And Depend wiki!
+Welcome to the Schedule And Depend wiki! This program has been developed to test some basic dependability mechanisms on NoCs. 
+
+***
 
 ### Features:
 Schedule and Depend has the following features:
@@ -20,8 +22,10 @@ Schedule and Depend has the following features:
 * Generates GSNoC simulator readable traffic files
 * Provides heavy logging for debugging
 
+***
 ### User Manual
 To set up the tool, please check: [User Manual](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/How-to-use-the-tool) page.
 
+***
 ### License
 This project is using GNU GENERAL PUBLIC LICENSE Version 2. enjoy.
