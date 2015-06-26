@@ -74,3 +74,24 @@ ClusteringIteration: The number of iterations for clustering local search algori
 
 ***
 ### Network Partitioning Config
+* EnablePartitioning: boolean that decides if the partitioning is happening
+* CriticalRegionNodes: nodes inside the critical region
+* GateToNonCritical: gate nodes to non critical region
+* GateToCritical: gates to critical region
+
+Guide lines for network partitioning: 
+
+1. Add links to be permanently broken to ListOfBrokenLinks. These links would be: 
+
+   * Links between a 'H' and a 'L' in both directions (this doesn't include gateways)
+   * outgoing links of from a 'L' node to a 'GNH' 
+   * outgoing links from 'GH' nodes to 'L' 
+
+2. append to VirtualBrokenLinksForNonCritical:
+
+  * outgoing links from 'GH' to 'H' nodes
+  * outgoing links from 'GNH' to 'H' nodes
+
+3. append to VirtualBrokenLinksForCritical:
+
+  * outgoing links from 'GNH' to 'L' nodes
