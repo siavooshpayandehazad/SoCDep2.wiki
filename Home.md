@@ -13,8 +13,8 @@ Schedule and Depend has the following features:
     * The tool supports: Ring,Line, 2D Mesh and Torus topologies
 * [Mapping/Scheduling](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Mapping-Scheduling): The tool provides some very basic mapping/scheduling.
 * [System Health Monitoring Unit](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/System-Health-Monitor) has been implemented and supports broken links, turns, nodes and also aging nodes. The tool also supports:
-    * event driven fault handling
-    * transient/permanent faults
+    * [Event Driven Fault Handling](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Event-Driven-Fault-Handling)
+    * Transient/permanent faults
 * [Routing Graphs](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph): Supports any turn model based routing algorithm, routers can be programmed individually by user
 * [Reachability](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Reachability-Calculation): Supports reach-ability calculations based on NoCDepend methodology (for
   deterministic and adaptive, minimal and non minimal path routing algorithms). Also supports reach-ability calculation for network partitioning based on NoCDepend Methodology and routing based on the reachability calculations for partitioned network.
