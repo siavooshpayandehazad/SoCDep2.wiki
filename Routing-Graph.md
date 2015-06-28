@@ -1,3 +1,6 @@
+At the moment all the routing decisions in the tool are made based on a graph called routing graph.
+Each router is defined as a set of nodes (one input and one output node for each port direction).
+
 All the links that go inside the router are called "I" and all the links that goes out of the router are called "O". In the figure below you see a simple diagram of the router ports with their naming.
 ```python
                     N-out  N-in
@@ -13,7 +16,8 @@ All the links that go inside the router are called "I" and all the links that go
                     |   |
                   S-out S-in
 ```
-Turns should be named with port 2 port naming convention. As an example E2N is a turn that connects input of East port of the router to output of North port
+The connections inside the router are either to/from local, strait lines to the opposite port or turns. The first two cases are automatically made by the tool and the state of the turns are decided by user in Config file or routing file.  
+Turns are named with port 2 port naming convention. As an example E2N is a turn that connects input of East port of the router to output of North port
 
 **Acknowledgement:** The Routing Graph is based on the idea from Thilo Kogge's Bachelor's Thesis: "Graph-based Methods for Property Evaluation of On-Chip Routing Algorithms and Implementation of a scalable Network-on-Chip Dependability Layer"
 ***
@@ -40,15 +44,15 @@ These would be the allowed turns on router 0. The path to file should be specifi
 
 ***
 ###Available Functions
-* GenerateNoCRouteGraph:
-* GenerateNoCRouteGraphFromFile: 
-* ReportTurnModel:
-* UpdateNoCRouteGraph:
-* FindRouteInRouteGraph:
+* GenerateNoCRouteGraph: Generates RG based on the user's turn model preference in Config file
+* GenerateNoCRouteGraphFromFile: Generates RG based on the RouteFile which is fed to the tool by user
+* ReportTurnModel: Reports the turn model chosen by user in Config file
+* UpdateNoCRouteGraph: Removes/adds a turn or link from/to RG. 
+* FindRouteInRouteGraph: finds the possible paths from a node in RG to another node in RG. Used for routing.
 
 ***
 ###Available Tests
 
 ***
 ###Available Reports
-* DrawRG:
+* DrawRG: Draws RG using matplotlib's pyplot
