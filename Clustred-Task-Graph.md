@@ -1,17 +1,18 @@
-Clustred Task Graph (CTG) is a directed graph implemented using networkx library(see https://networkx.github.io/)
+Clustred Task Graph (CTG) is a directed graph implemented using networkx library(see https://networkx.github.io/). The main function of this graph is to make the search 
+of the mapping algorithm smaller by clustering tasks together. 
 
 
 ***
 ### Available Functions
-* RemoveTaskFromCTG
-* AddTaskToCTG
-* CostFunction
-* ClearClustering
-* DeleteEmptyClusters
+* AddTaskToCTG: adds a task from TG to a cluster in CTG
+* RemoveTaskFromCTG: removes a task from TG for a cluster in CTG that contains that specific task
+* CostFunction: returns the cost of a certain clustering solution
+* ClearClustering: removes all the clustering information. 
+* DeleteEmptyClusters: This function is called after the clustering to remove empty clusters from the graph.
 
 ***
 ### Available Tests
-* DoubleCheckCTG
+* DoubleCheckCTG: double checks the information of CTG with the information in TG. 
 
 ***
 ### Available Reports
