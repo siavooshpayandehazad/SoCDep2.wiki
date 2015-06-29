@@ -3,3 +3,25 @@ Reachability calculation is based on the paper "NoCDepend: A flexible and scalab
 In our tool, we are using [Routing Graph](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph)s to see if a destination is reachable via a certain port of the router. This is a more general solution designed for non-minimal path routing schemes based on a turn model. 
 
 Note: This method still works for X-Y or Y-X routing. Since it is based on a turn model, but does not support minimal path adaptive routings at the moment.
+
+
+***
+###Available Functions
+* CalculateReachabilityWithRegions
+* ClearReachabilityCalculations
+* MergeRectangleWithNode
+* IsNodeInsideRectangle
+* MergeNodeWithRectangles
+* OptimizeReachabilityRectangles
+* IsDestinationReachableViaPort
+* CalculateReachability
+
+***
+###Available Tests
+* ReachabilityTest:
+
+***
+###Available Reports
+* ReportGSNoCFriendlyReachabilityInFile
+* ReportReachability
+* ReportReachabilityInFile
