@@ -30,3 +30,4 @@ The tool provides some very primitive mapping/scheduling including:
 * ReportMapping
 * DrawMappingDistribution
 * DrawMapping
+* VizLocalSearchOpt: Visualizes the cost of solutions during local search mapping optimization process
