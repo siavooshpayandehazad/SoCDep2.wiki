@@ -17,3 +17,4 @@ of the mapping algorithm smaller by clustering tasks together.
 ***
 ### Available Reports
 * ReportCTG: Reports in text format and also Draws CTG using matplotlib's pyplot
+* VizClusteringOpt: Visulaizes CTG optimization process 
