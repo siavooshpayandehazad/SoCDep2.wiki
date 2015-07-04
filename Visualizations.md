@@ -1,5 +1,3 @@
-![Architecture graph visualization](https://www.dropbox.com/home/ScheduleAndDependGithubPics?preview=AG.png)
-
 The tool generates visualizations of:
 * Task Graph (TG)
 * Architecture Graph (AG)
