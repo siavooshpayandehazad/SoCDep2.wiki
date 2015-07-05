@@ -16,6 +16,7 @@ Schedule and Depend has the following features:
     * [Event Driven Fault Handling](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Event-Driven-Fault-Handling)
     * Transient/permanent faults
 * [Routing Graphs](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph): Supports any turn model based routing algorithm, routers can be programmed individually by user
+* [PMC Graph](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/PMC-Graph)
 * [Reachability](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Reachability-Calculation): Supports reach-ability calculations based on NoCDepend methodology (for
   deterministic and adaptive, minimal and non minimal path routing algorithms). Also supports reach-ability calculation for network partitioning based on NoCDepend Methodology and routing based on the reachability calculations for partitioned network.
 * [Visualizations](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Visualizations): The tool generates visualizations of graphs made during the process and mapping and scheduling results
