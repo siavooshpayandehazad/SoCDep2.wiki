@@ -107,3 +107,4 @@ Guide lines for network partitioning:
 ***
 ###  Visualization Config
 * GenMappingFrames: Generates a frame for each step calculation in the optimization process 
+* FrameResolution: Resolution of the frames (in dpi) generated for animation. if set to a number bigger than 50, the task numbers are also written on the tasks. For below 50, its not visible so it doesn't get printed. 
