@@ -64,6 +64,7 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 * LocalSearchIterations: Number of iterations for local search mapping (used in LocalSearch and IterativeLocalSearch mappings)
 * IterativeLocalSearchIterations: Number of times the system runs the local search. 
 * Mapping_CostFunctionType:
+
 ***
 ### Scheduling Config
 * SlackCount: sets the number of repetitions of the critical tasks (task slack)
