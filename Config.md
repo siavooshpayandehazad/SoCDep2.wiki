@@ -57,6 +57,7 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 ### Clustering Config
 * ClusteringIteration: The number of iterations for clustering local search algorithm
 * Clustering_CostFunctionType
+
 ***
 ### Mapping Config
 * Mapping_Function: The mapping algorithm to be used by the system, the choices are: 'MinMin', 'MaxMin', 'MinExecutionTime', 'MinimumCompletionTime', 'LocalSearch', 'IterativeLocalSearch'
