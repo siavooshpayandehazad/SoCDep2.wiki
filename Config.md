@@ -9,7 +9,8 @@
 * TG_Type: user can decide how to generate TG, choices are RandomIndependent, RandomDependent or Manual
 
 For Random TG_Type (either RandomIndependent or RandomDependent):
-* NumberOfTasks: Number of Tasks in TG
+* NumberOfTasks: Total number of tasks in TG
+* NumberOfCriticalTasks: Number of critical tasks in TG  
 * NumberOfEdges: Number of dependencies between tasks in TG
 * WCET_Range: tasks WCET or execution time range
 * EdgeWeightRange: range of communication weight between tasks
@@ -54,14 +55,14 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 
 ***
 ### Clustering Config
-ClusteringIteration: The number of iterations for clustering local search algorithm
-
+* ClusteringIteration: The number of iterations for clustering local search algorithm
+* Clustering_CostFunctionType
 ***
 ### Mapping Config
 * Mapping_Function: The mapping algorithm to be used by the system, the choices are: 'MinMin', 'MaxMin', 'MinExecutionTime', 'MinimumCompletionTime', 'LocalSearch', 'IterativeLocalSearch'
 * LocalSearchIterations: Number of iterations for local search mapping (used in LocalSearch and IterativeLocalSearch mappings)
 * IterativeLocalSearchIterations: Number of times the system runs the local search. 
-
+* Mapping_CostFunctionType:
 ***
 ### Scheduling Config
 * SlackCount: sets the number of repetitions of the critical tasks (task slack)
@@ -95,3 +96,8 @@ Guide lines for network partitioning:
 3. append to VirtualBrokenLinksForCritical:
 
   * outgoing links from 'GNH' to 'L' nodes
+
+***
+###  PMCG Config
+* OneStepDiagonosable
+* TFaultDiagnosable
