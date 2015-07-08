@@ -10,16 +10,16 @@ The tool provides some very primitive mapping/scheduling including:
 ***
 ### Available Functions
 * Mapping
-* MakeInitialMapping
-* AddClusterToNode
-* RemoveClusterFromNode
-* ClearMapping
-* CostFunction
-* FindUnMappedTaskWithSmallestWCET
-* FindUnMappedTaskWithBiggestWCET
-* FindNodeWithSmallestCompletionTime
-* FindFastestNodes
-* MappingIntoString
+* MakeInitialMapping: randomly assigns clusters to the PEs. the only criteria is to get to a feasible solution. 
+* AddClusterToNode: trys to add the given cluster to given node, if cant route, returns false
+* RemoveClusterFromNode: Removes a cluster from its node, and removing all its mapped connections on the link
+* ClearMapping: removes all the mapping information from TG, CTG and AG
+* CostFunction: the configurable mapping cost function
+* FindUnMappedTaskWithSmallestWCET: descriptive title. at the moment used for greedy heuristics like min-min etc.
+* FindUnMappedTaskWithBiggestWCET: descriptive title. at the moment used for greedy heuristics like max-min etc.
+* FindNodeWithSmallestCompletionTime: descriptive title. at the moment used for greedy heuristics like min-min etc.
+* FindFastestNodes: descriptive title. at the moment used for greedy heuristics like MinExecutionTime etc.
+* MappingIntoString: turns a given mapping into a string. basically, it concatenates the PE number where each task is mapped with a space between them into a string. 
 
 ***
 ### Available Tests
@@ -28,6 +28,7 @@ The tool provides some very primitive mapping/scheduling including:
 ***
 ### Available Reports
 * ReportMapping
-* DrawMappingDistribution
-* DrawMapping
+* DrawMappingDistribution: draws distribution of mapped tasks based on the utilization and number of tasks mapped on each PE. looks like some heat-graph.
+* DrawMapping: Draws mapped tasks on processing elements for the final chosen mapping. 
 * VizMappingOpt: Visualizes the cost of solutions during local search mapping optimization process
+* GenerateFrames: Generates a frame based on each step of mapping optimization. later on user can use these frames to build an animation out of this process. would be really helpful for debugging and see effects of cost functions.
