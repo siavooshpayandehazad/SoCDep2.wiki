@@ -103,7 +103,8 @@ Guide lines for network partitioning:
 ###  PMCG Config
 * OneStepDiagonosable
 * TFaultDiagnosable
-
+* NodeTestExeTime: Execution time required for each test
+* NodeTestComWeight: Communication weight of each test data transfer
 ***
 ###  Visualization Config
 * GenMappingFrames: Generates a frame for each step calculation in the optimization process 
