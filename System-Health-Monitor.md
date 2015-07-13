@@ -34,5 +34,6 @@ And following methods:
 ***
 ###Available Reports
 * Report_NoC_SystemHealthMap
+* DrawSHM
 * ReportTheEvent
 * ReportMPM
