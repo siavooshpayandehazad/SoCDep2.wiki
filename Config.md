@@ -3,6 +3,7 @@
 * DebugInfo: enables basic info reporting on console  
 * DebugDetails: enables detailed report in the console  
 * LoGDirectory: sets the path to logging directory
+* TestMode: if True, activates program tests...
 
 ***
 ### TG  Config
