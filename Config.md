@@ -4,7 +4,7 @@
 * DebugDetails: enables detailed report in the console  
 * LoGDirectory: sets the path to logging directory
 * TestMode: if True, activates program tests...
-
+* EventDrivenFaultInjection: if True, runs event driven fault injection
 ***
 ### TG  Config
 * TG_Type: user can decide how to generate TG, choices are RandomIndependent, RandomDependent or Manual
