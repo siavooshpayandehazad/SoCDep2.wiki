@@ -26,6 +26,8 @@ And following methods:
 
 ***
 ###Available Tests
+* TestSHM:
+* TestBreaking:
 
 ***
 ###Available Reports
