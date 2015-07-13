@@ -26,8 +26,9 @@ And following methods:
 
 ***
 ###Available Tests
-* TestSHM:
-* TestBreaking:
+* TestSHM: Includes the following tests (can be used separately):
+ * TestBreaking:
+ * TestRestore: 
 
 ***
 ###Available Reports
