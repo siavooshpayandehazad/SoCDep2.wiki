@@ -66,6 +66,9 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 * IterativeLocalSearchIterations: Number of times the system runs the local search. 
 * Mapping_CostFunctionType:
 * MaxNumberOfIterations: is the total number of steps in the optimization process
+* SimulatedAnnealingIteration: number of iterations in simulated Annealing optimization
+* SA_InitialTemp:  the initial temperature for Simulated Annealing mapping optimization
+
 ***
 ### Scheduling Config
 * SlackCount: sets the number of repetitions of the critical tasks (task slack)
