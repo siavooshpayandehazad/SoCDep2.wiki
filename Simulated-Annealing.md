@@ -1,5 +1,4 @@
 
-
 ***
 ### Available Functions
 * OptimizeMapping_SA: applies the simulated annealing optimization algorithm for mapping of the tasks
