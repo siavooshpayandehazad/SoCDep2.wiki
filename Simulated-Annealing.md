@@ -1,3 +1,6 @@
+Available cooling methods:
+* Linear
+* Exponential
 
 ***
 ### Available Functions
