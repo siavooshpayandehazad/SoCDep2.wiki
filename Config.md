@@ -70,6 +70,7 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 * SimulatedAnnealingIteration: number of iterations in simulated Annealing optimization
 * SA_InitialTemp:  the initial temperature for Simulated Annealing mapping optimization
 * CoolingMethod: the cooling method for SA. available choices are: 'Linear','Exponential'
+* SA_Alpha: The cooling factor for Exponential cooling
 
 ***
 ### Scheduling Config
