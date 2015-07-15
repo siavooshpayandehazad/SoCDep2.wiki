@@ -20,6 +20,7 @@ The tool provides some very primitive mapping/scheduling including:
 * FindNodeWithSmallestCompletionTime: descriptive title. at the moment used for greedy heuristics like min-min etc.
 * FindFastestNodes: descriptive title. at the moment used for greedy heuristics like MinExecutionTime etc.
 * MappingIntoString: turns a given mapping into a string. basically, it concatenates the PE number where each task is mapped with a space between them into a string. 
+* HammingDistanceOfMapping: Returns the hamming distance between two mapping strings 
 
 ***
 ### Available Tests
