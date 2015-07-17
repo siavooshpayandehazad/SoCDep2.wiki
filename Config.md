@@ -66,6 +66,7 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 * LocalSearchIterations: Number of iterations for local search mapping (used in LocalSearch and IterativeLocalSearch mappings)
 * IterativeLocalSearchIterations: Number of times the system runs the local search. 
 * Mapping_CostFunctionType:
+* DistanceBetweenMapping: 
 * MaxNumberOfIterations: is the total number of steps in the optimization process
 * SimulatedAnnealingIteration: number of iterations in simulated Annealing optimization
 * SA_InitialTemp:  the initial temperature for Simulated Annealing mapping optimization
