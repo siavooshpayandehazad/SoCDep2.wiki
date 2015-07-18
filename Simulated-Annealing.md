@@ -10,6 +10,7 @@ Available cooling methods:
 * CalculateProbability: Calculates the probability of moving to the neighbouring solution
 * MoveToAnotherSolution: Finds a neighbour solution from the current solution
 * CalculateSlopeOfCost
+
 ***
 ### Available Tests
 
