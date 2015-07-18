@@ -76,6 +76,7 @@ Simulated Annealing options:
 * SA_Alpha: The cooling factor for Exponential and Adaptive cooling
 * CostMonitorQueSize: is the size of the queue that keeps track of solution costs. 
 * SlopeRangeForCooling: in each cooling step a linear regression would be applied on CostMonitor queue. if the slope of the line is between zero and SlopeRangeForCooling, SA starts cooling with rate of alpha.
+* MaxSteadyState: Maximum allowed number of steps without improvement
 
 ***
 ### Scheduling Config
