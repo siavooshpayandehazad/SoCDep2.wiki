@@ -1,4 +1,7 @@
-Welcome to the Schedule And Depend wiki! This program has been developed to test some basic dependability mechanisms on NoCs. 
+Welcome to the Schedule And Depend wiki! This program has been developed to test some basic dependability mechanisms on NoCs (and later on expanded to more general systems). The block diagram of the system in progress is shown in the figure on the right.
+
+<img src="https://cloud.githubusercontent.com/assets/6337603/8771919/7097a108-2ecf-11e5-9450-e721558be7ee.png" width="400" align="right">
+
 
 ***
 
