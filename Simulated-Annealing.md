@@ -43,7 +43,7 @@ Pseudo code for the overall SA:
 * NextTemp: Calculates the next temperature 
 * CalculateProbability: Calculates the probability of moving to the neighbouring solution
 * MoveToAnotherSolution: Finds a neighbour solution from the current solution
-* CalculateSlopeOfCost
+* CalculateSlopeOfCost: takes a queue of previous solutions, and applies linear regression to it and returns the slope of the result.
 
 ***
 ### Available Tests
