@@ -1,17 +1,3 @@
-Available cooling methods:
-* Linear: The temperature decreases linearly: 
-```python
-Temp = ((MaxIteration-Iteration)/MaxIteration)*InitialTemp
-```
-* Exponential: The temperature decreases exponentially:
-```python
-nextTemp = CurrentTemp * Config.SA_Alpha
-```
-* Adaptive:  We define a slope as the slope of linear regression for a window of previous solutions and 
-```python
-if Slope < Config.SlopeRangeForCooling and Slope > 0: Temp = CurrentTemp * Config.SA_Alpha else: Temp = CurrentTemp
-```
-
 Pseudo code for the overall SA:
  
 ```python
@@ -41,6 +27,20 @@ Pseudo code for the overall SA:
                BestCost = NewCost
         Temp = NewTemp(InitialTemp, i, MaxIteration, Temp)
 
+```
+
+Available cooling methods:
+* Linear: The temperature decreases linearly: 
+```python
+Temp = ((MaxIteration-Iteration)/MaxIteration)*InitialTemp
+```
+* Exponential: The temperature decreases exponentially:
+```python
+nextTemp = CurrentTemp * Config.SA_Alpha
+```
+* Adaptive:  We define a slope as the slope of linear regression for a window of previous solutions and 
+```python
+if Slope < Config.SlopeRangeForCooling and Slope > 0: Temp = CurrentTemp * Config.SA_Alpha else: Temp = CurrentTemp
 ```
 
 ***
