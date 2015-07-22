@@ -20,7 +20,9 @@ Pseudo code for the overall SA:
  BestCost = CurrentCost
  Temp = InitialTemp
  CostMonitor = empty queue
- for i=0 ; i < MaxIteration; i++ :
+ slope = None
+ ZeroSlopeCounter = 0
+ for i in range(0, MaxIteration):        # Termination criteria: SA has taken MaxIteration steps
         s' = find a neighbour solution(s)
         Schedule (s')
         NewCost = Cost(s')
@@ -31,6 +33,10 @@ Pseudo code for the overall SA:
         if AdaptiveCooling:    
                add current cost to CostMonitor Queue
                slope = CalculateSlopeOfCost(CostMonitor)
+               if slope == 0:
+                  ZeroSlopeCounter += 1
+               if ZeroSlopeCounter == Config.MaxSteadyState:    # Termination criteria for Adaptive cooling
+                    break
         if NewCost < BestCost then
                BestCost = NewCost
         Temp = NewTemp(InitialTemp, i, MaxIteration, Temp)
