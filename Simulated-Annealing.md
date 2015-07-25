@@ -17,12 +17,13 @@ The pseudo code for the overall SA is provided here:
         if random(0,1) < prob:
                s <--- s'
                CurrentCost = NewCost
-        if AdaptiveCooling:    
+        if Adaptive or Markov Cooling:    
                add current cost to CostMonitor Queue
                slope = CalculateSlopeOfCost(CostMonitor)
                if slope == 0:
                   ZeroSlopeCounter += 1
-               if ZeroSlopeCounter == Config.MaxSteadyState:    # Termination criteria for Adaptive cooling
+               if ZeroSlopeCounter == Config.MaxSteadyState
+                  or Temp <= 1:    # Termination criteria for Adaptive and Markov cooling
                     break
         if NewCost < BestCost then
                BestCost = NewCost
