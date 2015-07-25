@@ -15,7 +15,7 @@ Schedule and Depend has the following features:
     * we support partitioning of the network for hard real time tasks based on NoCDepend methodology
     * The tool supports: Ring,Line, 2D Mesh and Torus topologies
 * [Mapping/Scheduling](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Mapping-Scheduling): The tool provides some very basic mapping/scheduling with configurable cost function.
-* [System Health Monitoring Unit](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/System-Health-Monitor) has been implemented and supports broken links, turns, nodes and also aging nodes. The tool also supports:
+* [System Health Monitoring Unit](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/System-Health-Monitor)(SHMU) has been implemented and supports broken links, turns, nodes and also aging nodes. The tool also supports:
     * [Event Driven Fault Handling](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Event-Driven-Fault-Handling)
     * Transient/permanent faults
 * [Routing Graphs](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph): Supports any turn model based routing algorithm, routers can be programmed individually by user
