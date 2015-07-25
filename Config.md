@@ -78,6 +78,7 @@ Simulated Annealing options:
 * SlopeRangeForCooling: in each cooling step a linear regression would be applied on CostMonitor queue. if the slope of the line is between zero and SlopeRangeForCooling, SA starts cooling with rate of alpha.
 * MaxSteadyState: Maximum allowed number of steps without improvement
 * MarkovNum: Number of iterations for each temperature step
+* MarkovTempStep: Temperature decrease in each step
 
 ***
 ### Scheduling Config
