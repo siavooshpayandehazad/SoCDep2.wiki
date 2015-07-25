@@ -18,7 +18,7 @@ Schedule and Depend has the following features:
 * [System Health Monitoring Unit](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/System-Health-Monitor) (SHMU) has been implemented and supports broken links, turns, nodes and also aging nodes. The tool also supports:
     * [Event Driven Fault Handling](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Event-Driven-Fault-Handling)
     * Transient/permanent faults
-* [Routing Graphs](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph): Supports any turn model based routing algorithm, routers can be programmed individually by user
+* [Routing Graphs](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph) (RG): Supports any turn model based routing algorithm, routers can be programmed individually by user
 * [PMC Graph](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/PMC-Graph): calculates the PMC model for self testing of PEs on the chip, which results to Test Task Graph(TTG) Extraction that can be scheduled along side with the application.
 * [Reachability](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Reachability-Calculation): Supports reach-ability calculations based on NoCDepend methodology (for
   deterministic and adaptive, minimal and non minimal path routing algorithms). Also supports reach-ability calculation for network partitioning based on NoCDepend Methodology and routing based on the reachability calculations for partitioned network.
