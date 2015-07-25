@@ -53,7 +53,7 @@ Temp = InitialTemp - (Iteration/Config.MarkovNum)*Config.MarkovTempStep
 ### Available Functions
 * OptimizeMapping_SA: applies the simulated annealing optimization algorithm for mapping of the tasks
 * NextTemp: Calculates the next temperature 
-* CalculateProbability: Calculates the probability of moving to the neighbouring solution
+* Metropolis: Calculates the probability of moving to the neighbouring solution based on metropolis algorithm
 * MoveToAnotherSolution: Finds a neighbour solution from the current solution
 * CalculateSlopeOfCost: takes a queue of previous solutions, and applies linear regression to it and returns the slope of the result.
 
