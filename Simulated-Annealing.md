@@ -42,6 +42,10 @@ nextTemp = CurrentTemp * Config.SA_Alpha
 ```python
 if Slope < Config.SlopeRangeForCooling and Slope > 0: Temp = CurrentTemp * Config.SA_Alpha else: Temp = CurrentTemp
 ```
+* Markov: decreases the temperature by MarkovTempStep every MarkovNum step
+```python
+Temp = InitialTemp - (Iteration/Config.MarkovNum)*Config.MarkovTempStep
+```
 
 ***
 ### Available Functions
