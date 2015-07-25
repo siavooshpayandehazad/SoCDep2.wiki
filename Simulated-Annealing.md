@@ -22,8 +22,8 @@ The pseudo code for the overall SA is provided here:
                slope = CalculateSlopeOfCost(CostMonitor)
                if slope == 0:
                   ZeroSlopeCounter += 1
-               if ZeroSlopeCounter == Config.MaxSteadyState
-                  or Temp <= 1:    # Termination criteria for Adaptive and Markov cooling
+        # Additional termination criteria
+        if ZeroSlopeCounter == Config.MaxSteadyState or Temp <= 1:     
                     break
         if NewCost < BestCost then
                BestCost = NewCost
