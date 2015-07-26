@@ -12,6 +12,8 @@ The tool provides some very primitive mapping/scheduling including:
 ### Available Functions
 * Mapping
 * MakeInitialMapping: randomly assigns clusters to the PEs. the only criteria is to get to a feasible solution. 
+* MapTaskToNode
+* RemoveTaskFromNode
 * AddClusterToNode: trys to add the given cluster to given node, if cant route, returns false
 * RemoveClusterFromNode: Removes a cluster from its node, and removing all its mapped connections on the link
 * ClearMapping: removes all the mapping information from TG, CTG and AG
