@@ -14,6 +14,7 @@ Note: This method still works for X-Y or Y-X routing. Since it is based on a tur
 * MergeNodeWithRectangles
 * OptimizeReachabilityRectangles
 * IsDestinationReachableViaPort
+* IsDestReachableFromSource
 * CalculateReachability
 
 ***
