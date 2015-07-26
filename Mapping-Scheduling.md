@@ -5,6 +5,7 @@ The tool provides some very primitive mapping/scheduling including:
 * [Min-Min](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Simple-Greedy-Mapping), [Max-Min](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Simple-Greedy-Mapping)
 * [Minimum Completion Time](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Simple-Greedy-Mapping)
 * [Minimum Execution Time](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Simple-Greedy-Mapping)
+* [NMAP](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/NMAP)
 
 
 ***
