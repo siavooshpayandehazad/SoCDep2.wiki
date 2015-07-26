@@ -62,7 +62,7 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 
 ***
 ### Mapping Config
-* Mapping_Function: The mapping algorithm to be used by the system, the choices are: 'MinMin', 'MaxMin', 'MinExecutionTime', 'MinimumCompletionTime', 'LocalSearch', 'IterativeLocalSearch' and 'SimulatedAnnealing'
+* Mapping_Function: The mapping algorithm to be used by the system, the choices are: 'MinMin', 'MaxMin', 'MinExecutionTime', 'MinimumCompletionTime', 'NMAP', 'LocalSearch', 'IterativeLocalSearch' and 'SimulatedAnnealing'
 * LocalSearchIterations: Number of iterations for local search mapping (used in LocalSearch and IterativeLocalSearch mappings)
 * IterativeLocalSearchIterations: Number of times the system runs the local search. 
 * Mapping_CostFunctionType:
