@@ -28,6 +28,7 @@ Edges in task graph are representing communication between tasks which have the 
 * AssignDistance: 
 * GenerateTG: calls GenerateManualTG, GenerateRandomTG or GenerateRandomIndependentTG based on user specifications in Config file
 * CalculateMaxDistance: 
+* TasksCommunicationWeight: Returns a dictionary with task numbers as keys and total communication relevant to that task as value.
 
 ***
 ### Available Tests
