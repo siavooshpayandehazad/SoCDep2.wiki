@@ -32,6 +32,7 @@ Each directed edge is a tuple of (v,u), where v is the source and u is the sink 
    * GateToNonCritical: Sets the Region to 'GNH' for the nodes in this list
 * ReturnNodeLocation: Takes Node's ID as an integer and returns Cartesian location of the node in (x,y,z) format
 * ReturnNodeNumber: Takes a Cartesian location of the node in the format of (x,y,z) and returns Node's ID
+* ManhattanDistance
 
 ***
 ###Available Tests 
