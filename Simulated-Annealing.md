@@ -31,6 +31,7 @@ The pseudo code for the overall SA is provided here:
 
 ```
 
+####Cooling Schedule:
 Available cooling methods for SA are:
 * Linear: The temperature decreases linearly: 
 ```python
