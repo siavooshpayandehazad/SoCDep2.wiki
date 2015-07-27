@@ -40,6 +40,10 @@ Temp = ((MaxIteration-Iteration)/MaxIteration)*InitialTemp
 ```python
 nextTemp = CurrentTemp * Config.SA_Alpha
 ```
+* Logarithmic:
+```python
+nextTemp = Config.LogCoolingConstant * (1.0/log10(1+(Iteration+1))
+```
 * Adaptive:  We define a slope as the slope of linear regression for a window of previous solutions and 
 ```python
 if Slope < Config.SlopeRangeForCooling and Slope > 0: Temp = CurrentTemp * Config.SA_Alpha else: Temp = CurrentTemp
