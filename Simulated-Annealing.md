@@ -9,7 +9,8 @@ The pseudo code for the overall SA is provided here:
  CostMonitor = empty queue
  slope = None
  ZeroSlopeCounter = 0
- for i in range(0, MaxIteration):        # Termination criteria: SA has taken MaxIteration steps
+ # Termination criteria: SA has taken MaxIteration steps
+ for i in range(0, MaxIteration):        
         s' = find a neighbour solution(s)
         Schedule (s')
         NewCost = Cost(s')
