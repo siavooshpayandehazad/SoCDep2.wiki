@@ -72,13 +72,15 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 Simulated Annealing options:
 * SimulatedAnnealingIteration: number of iterations in simulated Annealing optimization
 * SA_InitialTemp:  the initial temperature for Simulated Annealing mapping optimization
-* CoolingMethod: the cooling method for SA. available choices are: 'Linear','Exponential', 'Adaptive'
+* SA_StopTemp: 
+* SA_CoolingMethod: the cooling method for SA. available choices are: 'Linear','Exponential', 'Adaptive', 'Markov', 'Logarithmic'
 * SA_Alpha: The cooling factor for Exponential and Adaptive cooling
 * CostMonitorQueSize: is the size of the queue that keeps track of solution costs. 
 * SlopeRangeForCooling: in each cooling step a linear regression would be applied on CostMonitor queue. if the slope of the line is between zero and SlopeRangeForCooling, SA starts cooling with rate of alpha.
 * MaxSteadyState: Maximum allowed number of steps without improvement
 * MarkovNum: Number of iterations for each temperature step
 * MarkovTempStep: Temperature decrease in each step
+* LogCoolingConstant
 
 ***
 ### Scheduling Config
