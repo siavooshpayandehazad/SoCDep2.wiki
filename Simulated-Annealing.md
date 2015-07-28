@@ -73,11 +73,11 @@ if Slope < Config.SlopeRangeForCooling and Slope > 0: Temp = CurrentTemp * Confi
 Temp = InitialTemp - (Iteration/Config.MarkovNum)*Config.MarkovTempStep
 ```
 
-* Aart's Schedule: 
+* Aart's Schedule: decreases the temperature at every K steps by the following formula:
 ```python
 Temp = float(CurrentTemp)/(1+(CurrentTemp*(log1p(Config.Delta)/StdDeviation)))
 ```
-Where StdDeviation is the standard deviation of the cost of K previous steps. K is determined by Config.CostMonitorQueSize. 
+Where StdDeviation is the standard deviation of the cost of K previous steps. K is determined by Config.CostMonitorQueSize. Delta is a user defined constant. lower Delta results in slower annealing process.
 
 ***
 ### Available Functions
