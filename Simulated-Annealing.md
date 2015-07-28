@@ -68,7 +68,7 @@ nextTemp = Config.LogCoolingConstant * (1.0/log10(1+(Iteration+1))
 ```python
 if Slope < Config.SlopeRangeForCooling and Slope > 0: Temp = CurrentTemp * Config.SA_Alpha else: Temp = CurrentTemp
 ```
-* Markov: decreases the temperature by MarkovTempStep every MarkovNum step
+* Markov: decreases the temperature by MarkovTempStep every MarkovNum step, in this case P(t)-the probability matrix-is constant in that period. 
 ```python
 Temp = InitialTemp - (Iteration/Config.MarkovNum)*Config.MarkovTempStep
 ```
