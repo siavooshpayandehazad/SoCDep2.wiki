@@ -1,4 +1,4 @@
-The termination criteria for SA is maximum number of steps or reaching temperatures below 1 degree. The idea is that we need to have control over exact number of steps to find a good solution. Normally SA has two nested loops but in our case, the temperature loop is embedded into NextTemp function. It supports all the functionalities of two nested loops and provides more control over cooling.
+The termination criteria for SA is maximum number of steps or reaching temperatures below SA_StopTemp degree. The idea is that we need to have control over exact number of steps to find a good solution. Normally SA has two nested loops but in our case, the temperature loop is embedded into NextTemp function. It supports all the functionalities of two nested loops and provides more control over cooling.
 The pseudo code for the overall SA is provided here:
  
 ```python
@@ -24,7 +24,7 @@ The pseudo code for the overall SA is provided here:
                if slope == 0:
                   ZeroSlopeCounter += 1
         # Additional termination criteria
-        if ZeroSlopeCounter == Config.MaxSteadyState or Temp <= 1:     
+        if ZeroSlopeCounter == Config.MaxSteadyState or Temp <= Config.SA_StopTemp:     
                     break
         if NewCost < BestCost then
                BestCost = NewCost
