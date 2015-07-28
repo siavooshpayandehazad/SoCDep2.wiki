@@ -81,6 +81,7 @@ Simulated Annealing options:
 * MarkovNum: Number of iterations for each temperature step
 * MarkovTempStep: Temperature decrease in each step
 * LogCoolingConstant
+* Delta: constant for Aarts annealing schedule. lower delta results in slower annealing process.
 
 ***
 ### Scheduling Config
