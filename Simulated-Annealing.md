@@ -42,7 +42,7 @@ Temp = ((MaxIteration-Iteration)/MaxIteration)*InitialTemp
 ```python
 nextTemp = CurrentTemp * Config.SA_Alpha
 ```
-* Logarithmic:
+* Logarithmic: Temperature decreases proportional to logarithm of number of steps:
 ```python
 nextTemp = Config.LogCoolingConstant * (1.0/log10(1+(Iteration+1))
 ```
