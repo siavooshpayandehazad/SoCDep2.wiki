@@ -83,6 +83,7 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 * MarkovTempStep: Temperature decrease in each step
 * LogCoolingConstant
 * Delta: constant for Aarts annealing schedule. lower delta results in slower annealing process.
+* HuangTargetValue: this is the threshold values for Huang's annealing schedule's counters.
 
 ***
 ### Scheduling Config
