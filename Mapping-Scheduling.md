@@ -36,4 +36,5 @@ The tool provides some very primitive mapping/scheduling including:
 * DrawMapping: Draws mapped tasks on processing elements for the final chosen mapping. 
 * VizMappingOpt: Visualizes the cost of solutions during local search mapping optimization process
 * VizCostSlope: Visualizes the slope of the linear regression in a window determined by Config.CostMonitorQueSize
+* VizHuangRace: Visualizes the race between Huang's counters during optimization process
 * GenerateFrames: Generates a frame based on each step of mapping optimization. later on user can use these frames to build an animation out of this process. would be really helpful for debugging and see effects of cost functions.
