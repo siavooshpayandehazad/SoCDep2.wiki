@@ -73,7 +73,7 @@ if Slope < Config.SlopeRangeForCooling and Slope > 0: Temp = CurrentTemp * Confi
 Temp = InitialTemp - (Iteration/Config.MarkovNum)*Config.MarkovTempStep
 ```
 
-* Aart's Schedule: decreases the temperature at every K steps by the following formula:
+* Aart's Schedule: Based on the annealing schedule proposed in the following paper: "Job Shop Scheduling by Simulated Annealing" by: Peter J. M. van Laarhoven, Emile H. L. Aarts, Jan Karel Lenstra. This schedule decreases the temperature at every K steps by the following formula:
 ```python
 Temp = float(CurrentTemp)/(1+(CurrentTemp*(log1p(Config.Delta)/StdDeviation)))
 ```
