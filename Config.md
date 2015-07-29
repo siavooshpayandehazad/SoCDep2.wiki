@@ -57,6 +57,7 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 
 ***
 ### Clustering Config
+* Clustering_Optimization: If False, turns the clustering off. In this case, each cluster would only contains one Task. This is equivalent of not performing clustering.
 * ClusteringIteration: The number of iterations for clustering local search algorithm
 * Clustering_CostFunctionType
 
