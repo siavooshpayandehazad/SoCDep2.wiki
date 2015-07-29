@@ -74,7 +74,7 @@ Simulated Annealing options:
 * SimulatedAnnealingIteration: number of iterations in simulated Annealing optimization
 * SA_InitialTemp:  the initial temperature for Simulated Annealing mapping optimization
 * SA_StopTemp: 
-* SA_CoolingMethod: the cooling method for SA. available choices are: 'Linear','Exponential', 'Adaptive', 'Markov', 'Logarithmic'
+* SA_AnnealingSchedule: the cooling method for SA. available choices are: 'Linear','Exponential', 'Adaptive', 'Markov', 'Logarithmic', 'Aart'
 * SA_Alpha: The cooling factor for Exponential and Adaptive cooling
 * CostMonitorQueSize: is the size of the queue that keeps track of solution costs. 
 * SlopeRangeForCooling: in each cooling step a linear regression would be applied on CostMonitor queue. if the slope of the line is between zero and SlopeRangeForCooling, SA starts cooling with rate of alpha.
