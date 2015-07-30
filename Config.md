@@ -70,20 +70,48 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 * DistanceBetweenMapping: 
 * MaxNumberOfIterations: is the total number of steps in the optimization process
 
-***Simulated Annealing options:***
-* SimulatedAnnealingIteration: number of iterations in simulated Annealing optimization
+####Simulated Annealing options:
+The following are the general config for SA.
+* SimulatedAnnealingIteration: number of iterations in simulated Annealing optimization. can be used as termination criteria.
 * SA_InitialTemp:  the initial temperature for Simulated Annealing mapping optimization
-* SA_StopTemp: 
+* SA_StopTemp: can be used as termination criteria.
+* SA_ReportSolutions: if True, prints the moves information to console
+* TerminationCriteria: Decides about termination criteria of the SA. available choices are: 'IterationNum', 'StopTemp'
 * SA_AnnealingSchedule: the cooling method for SA. available choices are: 'Linear','Exponential', 'Adaptive', 'Markov', 'Logarithmic', 'Aart'
+
+for each different Schedule, please check the config under its name in the following sub-sections:
+
+##### Linear Schedule
+the temperature decreases with the following slope: -(SA_InitialTemp/SimulatedAnnealingIteration)
+* SimulatedAnnealingIteration: number of iterations in simulated Annealing optimization.
+* SA_InitialTemp:  the initial temperature for Simulated Annealing mapping optimization.
+
+#####Exponential Schedule
 * SA_Alpha: The cooling factor for Exponential and Adaptive cooling
-* CostMonitorQueSize: is the size of the queue that keeps track of solution costs. 
+
+#####Adaptive Schedule
+* CostMonitorQueSize: is the size of the queue that keeps track of solution costs. Queue will act like a FILO. 
 * SlopeRangeForCooling: in each cooling step a linear regression would be applied on CostMonitor queue. if the slope of the line is between zero and SlopeRangeForCooling, SA starts cooling with rate of alpha.
 * MaxSteadyState: Maximum allowed number of steps without improvement
-* MarkovNum: Number of iterations for each temperature step
+
+#####Markov's Schedule
+* MarkovNum: Number of steps in each temperature
 * MarkovTempStep: Temperature decrease in each step
-* LogCoolingConstant
+
+#####Logarithmic's Schedule
+* LogCoolingConstant: cooling constant 
+
+#####Aart's Schedule
 * Delta: constant for Aarts annealing schedule. lower delta results in slower annealing process.
-* HuangTargetValue: this is the threshold values for Huang's annealing schedule's counters.
+* CostMonitorQueSize: Fixed number of iterations for each temperature step. the queue will be flushed every time it gets full.
+
+#####Huang's Schedule
+* Delta: constant for Huang's annealing schedule. lower delta results in slower annealing process.
+* HuangAlpha:
+* HuangN:
+* HuangTargetValue1: this is the threshold values for Huang's annealing schedule's counter 1.
+* HuangTargetValue2: this is the threshold values for Huang's annealing schedule's counter 2.
+* CostMonitorQueSize: Since there is no guarantee that Huang's Schedule terminates, these are the maximum number of steps that is allowed in one temperature, In this case, Huang's schedule would act like Aart's Schedule. the queue will be flushed every time it gets full.
 
 ***
 ### Scheduling Config
