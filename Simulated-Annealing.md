@@ -34,13 +34,8 @@ The pseudo code for the overall SA is provided here:
         if random(0,1) < prob:
                s <--- s'
                CurrentCost = NewCost
-        if Adaptive or Markov Cooling:    
-               add current cost to CostMonitor Queue
-               slope = CalculateSlopeOfCost(CostMonitor)
-               if slope == 0:
-                  ZeroSlopeCounter += 1
-        # Additional termination criteria
-        if ZeroSlopeCounter == Config.MaxSteadyState or Temp <= Config.SA_StopTemp:     
+        Calculations for specific annealing schedule
+        if Termination criteria:     
                     break
         if NewCost < BestCost then
                BestCost = NewCost
