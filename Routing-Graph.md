@@ -55,4 +55,4 @@ These would be the allowed turns on router 0. The path to file should be specifi
 
 ***
 ###Available Reports
-* DrawRG: Draws RG using matplotlib's pyplot
+* Draw2DRG: Draws RG for 2D topologies using matplotlib's pyplot
