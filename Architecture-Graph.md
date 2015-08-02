@@ -25,6 +25,7 @@ Each directed edge is a tuple of (v,u), where v is the source and u is the sink 
    * Line, 
    * 2D Mesh 
    * 2D Torus
+   * 3D Mesh 
 * GenerateAG: calls GenerateManualAG or GenerateGenericTopologyAG based on user preference
 * UpdateAGRegions: Updates the Region field in AG node attributes from following lists in Config file:
    * CriticalRegionNodes Sets the Region to 'H' for the nodes in this list
