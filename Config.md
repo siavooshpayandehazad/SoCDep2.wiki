@@ -104,6 +104,7 @@ the temperature decreases with the following slope: -(SA_InitialTemp/SimulatedAn
 #####Aart's Schedule
 * Delta: constant for Aarts annealing schedule. lower delta results in slower annealing process.
 * CostMonitorQueSize: Fixed number of iterations for each temperature step. the queue will be flushed every time it gets full.
+* SA_Alpha: in case of standard deviation of CostMonitor being zero, the schedule cools down with rate SA_Alpha
 
 #####Huang's Schedule
 * Delta: constant for Huang's annealing schedule. lower delta results in slower annealing process.
@@ -112,6 +113,7 @@ the temperature decreases with the following slope: -(SA_InitialTemp/SimulatedAn
 * HuangTargetValue1: this is the threshold values for Huang's annealing schedule's counter 1.
 * HuangTargetValue2: this is the threshold values for Huang's annealing schedule's counter 2.
 * CostMonitorQueSize: Since there is no guarantee that Huang's Schedule terminates, these are the maximum number of steps that is allowed in one temperature, In this case, Huang's schedule would act like Aart's Schedule. the queue will be flushed every time it gets full.
+* SA_Alpha: in case of standard deviation of CostMonitor being zero, the schedule cools down with rate SA_Alpha
 
 ***
 ### Scheduling Config
