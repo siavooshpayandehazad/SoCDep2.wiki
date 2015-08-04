@@ -1,5 +1,5 @@
 ### System requirements:
-* Python version: 2.6.9
+* Python version: 2.7.6
 * Libraries needed:
    * networkx:     https://networkx.github.io/
    * matplotlib:   http://matplotlib.org/
