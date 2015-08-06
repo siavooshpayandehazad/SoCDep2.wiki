@@ -16,6 +16,7 @@ Note: This method still works for X-Y or Y-X routing. Since it is based on a tur
 * IsDestinationReachableViaPort
 * IsDestReachableFromSource
 * CalculateReachability
+* ReachabilityMetric: returns the ratio of sum of number of reachable nodes for each node to all possible reachable case (where each node can reach all other nodes)
 
 ***
 ###Available Tests
