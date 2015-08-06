@@ -34,6 +34,12 @@ The following is only for Manual TG_Type:
 * Network_Y_Size: dimension of the network in Y coordinate
 * Network_Z_Size: 3D is not implemented yet
 
+For Vertical Link placement optimization:
+* FindOptimumAG: if true, runs the VL placement optimization 
+* VL_OptAlg: Optimization Algorithm, available choices are: "Local Search"
+* AG_Opt_Iterations: Number of Iterations for VL Placement Optimization
+* VerticalLinksNum: Number of possible Veritcal Links to place
+
 Only for Manual AG_Type:
 * PE_List: List of IDs for PEs
 * AG_Edge_List: List of edges connecting these PEs
