@@ -36,8 +36,9 @@ The following is only for Manual TG_Type:
 
 For Vertical Link placement optimization:
 * FindOptimumAG: if true, runs the VL placement optimization 
-* VL_OptAlg: Optimization Algorithm, available choices are: "Local Search"
-* AG_Opt_Iterations: Number of Iterations for VL Placement Optimization
+* VL_OptAlg: Optimization Algorithm, available choices are: "Local Search", "IterativeLocalSearch"
+* AG_Opt_Iterations_LS: Number of Iterations for VL Placement Optimization for local search
+* AG_Opt_Iterations_ILS: Number of Iterations for VL Placement Optimization for iterative local search
 * VerticalLinksNum: Number of possible Veritcal Links to place
 
 Only for Manual AG_Type:
