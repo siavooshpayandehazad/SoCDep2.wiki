@@ -4,6 +4,8 @@
    * networkx:     https://networkx.github.io/
    * matplotlib:   http://matplotlib.org/
    * scipy:        http://www.scipy.org/
+   * Tkinter: 
+   * PIL:
 
 ***
 
