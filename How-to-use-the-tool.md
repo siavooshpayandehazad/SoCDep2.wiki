@@ -8,4 +8,6 @@
    * PIL:          https://pypi.python.org/pypi/Pillow/2.2.1
 
 ***
-Run main.py and set the configuration according to [Config](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Config) in the GUI.
+Run main.py
+ * with no arguments: The configuration would be according to [Config](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Config) file. 
+ * with '-GUI': Graphical User Interface would pop up for configuration. 
