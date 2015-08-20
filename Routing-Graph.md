@@ -49,6 +49,8 @@ These would be the allowed turns on router 0. The path to file should be specifi
 * ReportTurnModel: Reports the turn model chosen by user in Config file
 * UpdateNoCRouteGraph: Removes/adds a turn or link from/to RG. 
 * FindRouteInRouteGraph: finds the possible paths from a node in RG to another node in RG. Used for routing.
+* ReturnMinimalPaths: Used for finding minimal path routes in routing graphs. 
+
 
 ***
 ###Available Tests
