@@ -158,10 +158,12 @@ Guide lines for network partitioning:
 
 ***
 ###  PMCG Config
-* OneStepDiagonosable
-* TFaultDiagnosable
+* GeneratePMCG: enables PMC graphs generation
+* OneStepDiagonosable: if True, tool generates One Step Diagnosable graphs. if False, it generates Sequentially diagnosable PMC Graph
+* TFaultDiagnosable: int number, if set to None, would use (n-1)/2
 * NodeTestExeTime: Execution time required for each test
 * NodeTestComWeight: Communication weight of each test data transfer
+
 ***
 ###  Visualization Config
 * GenMappingFrames: Generates a frame for each step calculation in the optimization process 
