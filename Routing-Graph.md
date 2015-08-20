@@ -23,12 +23,14 @@ Turns are named with port 2 port naming convention. As an example E2N is a turn 
 ***
 
 ### How To generate RoutingFile.txt:
-This file is made to enable user to manually control routing algorithm via turn model in every single router. This file starts with the following 2 lines:
+This file is made to enable user to manually control routing algorithm via turn model in every single router. This file starts with the following 2 lines (for 2D network):
 
         Ports:
 	        N W L E S
-	
-This will show what are the allowed ports in the network.
+
+This will show what are the allowed ports in the network. In case of 3D network the 2nd line should be replaced with the following:
+
+                U N W L E S D
 
 **Important note:** Make sure that the Local is in the middle, and opposite directions should have same distance from local. This would be used to construct the direct paths in the router. 
 
