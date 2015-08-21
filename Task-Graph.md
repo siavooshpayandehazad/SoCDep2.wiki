@@ -12,6 +12,7 @@ Nodes in task graph are representing tasks which have the following attributes:
 * Priority: not implemented yet
 * Distance: 
 * Release: Release time of the task 
+* Type: The Task type (either 'App' or 'Test')
 
 Edges in task graph are representing communication between tasks which have the following attributes:
 * Criticality: Criticality of the communication. an edge would be considered critical if source and destination are both critical or one of them is gate way and the other is critical. Note that edges do not have 'GH', and 'GNH' levels.
