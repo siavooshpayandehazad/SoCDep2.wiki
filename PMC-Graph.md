@@ -8,6 +8,7 @@ Based on PMCG, we generate a Test Task Graph (TTG) which is acyclic directed gra
 * GenerateOneStepDiagnosablePMCG:
 * GenerateSequentiallyDiagnosablePMCG: 
 * GenerateTestTGFromPMCG:
+* InsertTestTasksinTG: Takes PMCG and adds the TTG tasks to TG as Test Tasks
 
 ***
 ### Available Tests:
