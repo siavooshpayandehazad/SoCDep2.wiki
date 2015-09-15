@@ -7,6 +7,8 @@
    * Tkinter:      https://wiki.python.org/moin/TkInter
    * PIL:          https://pypi.python.org/pypi/Pillow/2.2.1
 
+If you add some new dependency, please add it in Utilities/misc/CheckForDependencies function
+
 ***
 Run main.py
  * with no arguments: The configuration would be according to [Config](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Config) file. 
