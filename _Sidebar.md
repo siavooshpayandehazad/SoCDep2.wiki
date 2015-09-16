@@ -1,5 +1,6 @@
 **NEWS:**
 
+* Sep 16th: Added Memory Usage Tracker
 * Sep 15th: Unit-testing module added [pass -UTEST as argument to Main.py]
 * Aug 30th: Added Support for Benchmark Algorithms through DOT files
 * Aug 22th: PMC mapping and Scheduling added
