@@ -1,5 +1,6 @@
 **NEWS:**
 
+* Sep 27th: Added more cost function options and also swap move to clustering optimization
 * Sep 24th: Added more support for benchmark algorithms[pass -BENCHMARK plus 'idct' or 'fdct' to Main.py]
 * Sep 16th: Added Memory Usage Tracker
 * Sep 15th: Unit-testing module added [pass -UTEST as argument to Main.py]
