@@ -66,7 +66,16 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 ### Clustering Config
 * Clustering_Optimization: If False, turns the clustering off. In this case, each cluster would only contains one Task. This is equivalent of not performing clustering.
 * ClusteringIteration: The number of iterations for clustering local search algorithm
-* Clustering_CostFunctionType
+* Clustering_CostFunctionType: can be:
+  * 'SD' = Com_Weight_SD + Node_Util_SD
+  * 'SD+MAX' = Com_Weight_SD + MaxComWeight + Node_Util_SD + MaxNodeUtil
+  * 'MAX' = MaxComWeight + MaxNodeUtil
+  * 'MAXCOM' = MaxComWeight
+  * 'AVGUTIL' = sum(ClusterUtilization)/len(ClusterUtilization)
+  * 'SUMCOM' = sum(CommunicationWeight)   
+* ClusteringOptMove: Type of Move for Clustering optimization can be: 
+  * RandomTaskMove: randomly chooses a task from a cluster and moves it to another random cluster
+  * Swap: randomly chooses a 2 tasks from 2 clusters and Swaps them
 
 ***
 ### Mapping Config
