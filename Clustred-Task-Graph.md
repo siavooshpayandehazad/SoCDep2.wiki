@@ -9,6 +9,9 @@ of the mapping algorithm smaller by clustering tasks together.
 * CostFunction: returns the cost of a certain clustering solution
 * ClearClustering: removes all the clustering information. 
 * DeleteEmptyClusters: This function is called after the clustering to remove empty clusters from the graph.
+* CTG_OptimizationMove: Controls the Optimization moves for CTG optimization
+* RandomTaskMove: Randomly chooses one task from CTG and moves it from its cluster to another random cluster
+* TaskSwap: randomly chooses 2 tasks in CTG and swaps them.
 
 ***
 ### Available Tests
