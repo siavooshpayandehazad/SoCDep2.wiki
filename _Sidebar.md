@@ -1,5 +1,6 @@
 **NEWS:**
 
+* Oct 16th: We have the webpage up, you can find it [here](http://siavooshpayandehazad.github.io/ScheduleAndDepend/).
 * Sep 27th: Added more cost function options and also swap move to clustering optimization
 * Sep 24th: Added more support for benchmark algorithms[pass -BENCHMARK plus 'idct' or 'fdct' to Main.py]
 * Sep 16th: Added Memory Usage Tracker
