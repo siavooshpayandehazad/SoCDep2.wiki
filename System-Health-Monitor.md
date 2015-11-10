@@ -16,6 +16,7 @@ And following methods:
 * RestoreToPreviousSnapShot: Restores the SHM to a previously saved System Health Snapshot
 * AddCurrentMappingToMPM: Adds The current mapping of the system to a dictionary called MPM, the key would be the fault configuration of the system 
 * CleanMPM: Clears MPM
+* UpdateNodeTemp: Updates temperature of the node.
 
 ***
 ###Available Functions
