@@ -38,3 +38,4 @@ And following methods:
 * DrawSHM
 * ReportTheEvent
 * ReportMPM
+* DrawTempDistribution
