@@ -7,6 +7,7 @@
    * Tkinter:      https://wiki.python.org/moin/TkInter
    * PIL:          https://pypi.python.org/pypi/Pillow/2.2.1
    * pympler:      https://pythonhosted.org/Pympler/
+   * simpy:        https://simpy.readthedocs.org
 
 If you add some new dependency, please add it in ConfigAndPackages/PackageFile in ImportModules list.
 
