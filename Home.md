@@ -26,6 +26,7 @@ Schedule and Depend has the following features:
 * Configurable via Graphical User Interface
 * [Visualizations](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Visualizations): The tool generates visualizations of graphs made during the process and mapping and scheduling results
 * Generates GSNoC simulator readable traffic files
+* Simulator for inserting faults into the system while running the system
 * Provides heavy logging for debugging
 
 ***
