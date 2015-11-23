@@ -2,13 +2,13 @@ Architecture Graph is a directed graph built using networkx library(see https://
 
 Each node has the following attributes: 
 * Node: Which represents the Processing Element and contains the following:
-** MappedTasks: list of all the tasks mapped on the node 
-** Scheduling:  is a dictionary of allocated times for tasks
-** Utilization: is an integer that keeps sum of execution time of tasks scheduled on the node, This does not include the slack inserted for each task since the PE is idle
+   * MappedTasks: list of all the tasks mapped on the node 
+   * Scheduling:  is a dictionary of allocated times for tasks
+   * Utilization: is an integer that keeps sum of execution time of tasks scheduled on the node, This does not include the slack inserted for each task since the PE is idle
 * Router: Which represents the router module in each NoC Tile
-** Unreachable: is a dictionary which keeps the unreachable areas for each port in an entry as a list of rectangles 
-** MappedTasks: Is reserved for later addition of mapping the packets 
-** Scheduling: Is reserved for later scheduling of packets
+   * Unreachable: is a dictionary which keeps the unreachable areas for each port in an entry as a list of rectangles 
+   * MappedTasks: Is reserved for later addition of mapping the packets 
+   * Scheduling: Is reserved for later scheduling of packets
 * Region: string showing the region of the node:
    * 'H': high critical, 
    * 'L': low critical, 
