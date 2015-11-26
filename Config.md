@@ -5,6 +5,7 @@
 * LoGDirectory: sets the path to logging directory
 * TestMode: if True, activates program tests...
 * EventDrivenFaultInjection: if True, runs event driven fault injection
+* MemoryProfiler: if True, runs the memory profiler
 
 ***
 ### TG  Config
