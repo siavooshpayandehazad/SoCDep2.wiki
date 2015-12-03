@@ -57,7 +57,11 @@ as an example if AG_Edge_List[i] = (1, 2) and AG_Edge_Port_List[i] = (E, W), it 
 * FlowControl: The flow control of the router. can be: "Wormhole", "StoreAndForward"
 
 ***
-### SHM  Config
+### Dark Silicon  Config
+*DarkSiliconPercentage: Percentage of cores that are turned off
+
+***
+### SHMU  Config
 * NumberOfRects: Defines number or rectangles stored per router output for reachability calculation
 * ListOfBrokenLinks: A list of links that user would like to break as initial defects of the system
 * ListOfBrokenPEs: A list of PEs that user would like to break as initial defects of the system
