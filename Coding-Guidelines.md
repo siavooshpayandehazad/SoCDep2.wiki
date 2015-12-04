@@ -9,8 +9,12 @@ Some guidelines for writing code:
   * For the functions without a docstring, please make an entry in todo list in README file 
 
 * logging: 
-  * All the debug-logging should go directly in the logging file:: Do not over-crowed the command line 
+  * All the debug-logging should go directly in the logging file: Do not over-crowed the command line 
+
+* Directory Management:
+  * generated files goes to "src/main/python/Generated_Files" folder
+  * generated Drawings or Animations goes to "src/main/python/GeneratedDrawing" folder
 
 * Documentation:
   * In case of introducing a new function, add the function to the wiki
-  * In case of adding a file, add the file to the "Project Directory Map" in README file
+  * In case of adding a file, run "GenerateReadMe" Script from scripts folder and push
