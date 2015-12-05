@@ -25,7 +25,7 @@ Schedule and Depend has the following features:
   deterministic and adaptive, minimal and non minimal path routing algorithms). Also supports reach-ability calculation for network partitioning based on NoCDepend Methodology and routing based on the reachability calculations for partitioned network.
 * Configurable via Graphical User Interface
 * [Visualizations](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Visualizations): The tool generates visualizations of graphs made during the process and mapping and scheduling results
-* Generates GSNoC simulator readable traffic files
+* Generates GSNoC and Noxim simulator readable traffic files
 * [Simulator environment](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Simulator-Environment) for inserting faults into the system while running the system
 * Provides heavy logging for debugging
 
