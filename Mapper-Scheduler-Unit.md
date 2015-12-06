@@ -1,10 +1,10 @@
 Mapper Scheduler Unit (MSU) Keeps models of the application as Task Graph (TG), architecture as Architecture Graph(AG) and routing model as Routing Graph (RG) which it updates based on the current fault configuration of the system. In cases of need for task clustering for reducing search space of the mapping optimization algorithm, a Clustered Task Graph (CTG) model is also kept in MSU.  MSU then maps the application onto architecture under fault configuration received from SHMU via SHM as:
 
-M(App, Arch): TG(V, E) --> AG(P(F), C(F)) 
+M(App, Arch): TG(V, E) -->  AG(PE(F), R(F), C(F)) 
 
 or:
 
-M(App, Arch): CTG(V, E) --> AG(P(F), C(F)) 
+M(App, Arch): CTG(V, E) -->  AG(PE(F), R(F), C(F)) 
 
 The tool provides some very primitive mapping/scheduling including:
 
