@@ -1,4 +1,4 @@
-Architecture Graph is a directed graph built using networkx library(see https://networkx.github.io/). Each node in graph represents a Processing Element(PE) and a Router in a Network on Chip(NoC) based system. 
+Architecture Graph is a directed graph AG(PE(F), R(F), C(F)) where PE(F) is a ${pe_i}$ is  describing  the ith-processing element under fault configuration F.  built using networkx library(see https://networkx.github.io/). Each node in graph represents a Processing Element(PE) and a Router in a Network on Chip(NoC) based system. 
 
 Each node has the following attributes: 
 * Node: Which represents the Processing Element and contains the following:
