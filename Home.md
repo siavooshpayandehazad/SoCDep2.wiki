@@ -16,9 +16,7 @@ Schedule and Depend has the following features:
     * supports: Ring,Line, 2D Mesh, 2D Torus and 3DMesh topologies
     * supports vertical link placement optimization based on reachability metrics to maximize reachability in network
 * [Mapping/Scheduling](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Mapping-Scheduling): The tool provides some very basic mapping/scheduling with configurable cost function.
-* [System Health Monitoring Unit](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/System-Health-Monitor) (SHMU) has been implemented and supports broken links, turns, nodes and also aging nodes. The tool also supports:
-    * [Event Driven Fault Handling](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Event-Driven-Fault-Handling)
-    * Transient/permanent faults
+* [System Health Monitoring Unit](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/System-Health-Monitor) (SHMU) has been implemented and supports broken links, turns, nodes and also aging nodes.
 * [Routing Graphs](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph) (RG): Supports any turn model based routing algorithm, routers can be programmed individually by user
 * [PMC Graph](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/PMC-Graph): calculates the PMC model for self testing of PEs on the chip, which results to Test Task Graph(TTG) Extraction that can be scheduled along side with the application.
 * [Reachability](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Reachability-Calculation): Supports reach-ability calculations based on NoCDepend methodology (for
@@ -27,6 +25,7 @@ Schedule and Depend has the following features:
 * [Visualizations](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Visualizations): The tool generates visualizations of graphs made during the process and mapping and scheduling results
 * Generates GSNoC and Noxim simulator readable traffic files
 * [Simulator environment](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Simulator-Environment) for inserting faults into the system while running the system
+     * [Event Driven Fault Handling](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Event-Driven-Fault-Handling)
 * Provides heavy logging for debugging
 
 ***
