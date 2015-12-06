@@ -7,6 +7,12 @@ The tool provides some very primitive mapping/scheduling including:
 * [Minimum Execution Time](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Simple-Greedy-Mapping)
 * [NMAP](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/NMAP)
 
+***
+###Mapping Cost Function
+Dierent cost functions are available:
+* C1=(Makespan of Links) +(Makespan of Nodes)
+* C2=Max(Makespan of Links) +Max(Makespan of Nodes)
+* C3 =C1+C2
 
 ***
 ### Available Functions
