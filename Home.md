@@ -1,10 +1,8 @@
-Welcome to the Schedule And Depend wiki! This program has been developed to test some basic dependability mechanisms on NoCs (and later on expanded to more general systems). The block diagram of the system in progress is shown in the figure on the right.
-
 <img src="https://cloud.githubusercontent.com/assets/6337603/8888311/3f38a1c6-32b1-11e5-8070-ecc212872d22.png" width="400" align="right">
 
+Welcome to the Schedule And Depend wiki! This program has been developed to test some basic dependability mechanisms on NoCs (and later on expanded to more general systems). The block diagram of the system in progress is shown in the figure on the right.
 
 ***
-
 ### Features:
 Schedule and Depend has the following features:
 * [Mapper/Scheduler Unit](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Mapper-Scheduler-Unit): The tool provides some very basic mapping/scheduling with configurable cost function. MSU keeps the following models:
