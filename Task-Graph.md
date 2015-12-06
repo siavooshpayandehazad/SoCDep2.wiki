@@ -2,10 +2,10 @@ Task Graph is a Directed Acyclic Graph (DAG), TG(V,E) where V is the set of task
 
 Nodes in task graph are representing tasks which have the following attributes:
 * WCET: Worst Case Execution Time (or in case of soft real time tasks just execution time)
-* Criticality: Tasks are divided into several classes. (for more information about Gateways please refer to Hollstein, T.; Azad, S.P.; Kogge, T.; Niazmand, B., "Mixed-criticality NoC partitioning based on the NoCDepend dependability technique," in Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC), 2015 10th International Symposium on , vol., no., pp.1-8, June 29 2015-July 1 2015 doi: 10.1109/ReCoSoC.2015.7238094)
+* Criticality: Tasks are divided into several classes. 
     * High critical tasks ('H'), 
-    * Gateway To Critical ('GH'), 
-    * Gateway to Non-Critical ('GNH'), 
+    * Gateway To Critical ('GH'),<sup>1</sup> 
+    * Gateway to Non-Critical ('GNH'), <sup>1</sup>
     * Low Critical ('L')
 * Cluster: the cluster ID that the task is in, initially None 
 * Node: the node ID that the task is mapped on, initially None 
@@ -39,3 +39,8 @@ Edges in task graph are representing communication between tasks which have the 
 ### Available Reports
 * ReportTaskGraph: reports TG in text format
 * DrawTaskGraph: Draws TG using matplotlib's pyplot
+
+
+
+***
+<sup>1</sup> for more information about Gateways please refer to Hollstein, T.; Azad, S.P.; Kogge, T.; Niazmand, B., "Mixed-criticality NoC partitioning based on the NoCDepend dependability technique," in Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC), 2015 10th International Symposium on , vol., no., pp.1-8, June 29 2015-July 1 2015 doi: 10.1109/ReCoSoC.2015.7238094
