@@ -20,7 +20,7 @@ Schedule and Depend has the following features:
    * [[Most Probable Mappings]]
 * [System Health Monitoring Unit](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/System-Health-Monitoring-Unit) (SHMU) is responsible for tracking diagnosis information. The fault information (broken links, turns, nodes and also aging nodes) collected from the system provides SHMU with a holistic  view  of  system  components health  status. 
    * System Health Map (SHM): is a shared memory between SHMU and Mapper/Scheduler Unit (MSU) for passing information from SHMU to MSU.
-   * Fault Classification
+   * [[Fault Classification]]
 * Graphical User Interface for easy configuration
 * [Visualizations](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Visualizations): The tool generates visualizations of graphs made during the process and mapping and scheduling results
 * GSNoC and Noxim simulator readable traffic files generation
