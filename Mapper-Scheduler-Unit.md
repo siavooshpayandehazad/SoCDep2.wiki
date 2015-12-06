@@ -10,9 +10,11 @@ Mapper Scheduler Unit (MSU) Keeps models of the application as Task Graph (TG), 
 ***
 ###Mapping Cost Function
 Dierent cost functions are available:
-* C1=(Makespan of Links) +(Makespan of Nodes)
+* C1= SD(Makespan of Links) + SD(Makespan of Nodes)
 * C2=Max(Makespan of Links) +Max(Makespan of Nodes)
 * C3 =C1+C2
+
+where SD stands for Standard Deviation.
 
 ***
 ### Available Functions
