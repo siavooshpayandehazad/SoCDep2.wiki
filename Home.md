@@ -16,9 +16,9 @@ Schedule and Depend has the following features:
       * supports network partitioning for hard real time tasks based on NoCDepend methodology
       * supports: Ring,Line, 2D Mesh, 2D Torus and 3DMesh topologies
       * supports vertical link placement optimization based on reachability metrics to maximize reachability in network
+   * [Routing Graphs](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph) (RG): Supports any turn model based routing algorithm, routers can be programmed individually by user.
 * [System Health Monitoring Unit](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/System-Health-Monitoring-Unit) (SHMU) is responsible for tracking diagnosis information. The fault information (broken links, turns, nodes and also aging nodes) collected from the system provides SHMU with a holistic  view  of  system  components health  status. 
    * System Health Map (SHM): is a shared memory between SHMU and Mapper/Scheduler Unit (MSU) for passing information from SHMU to MSU.
-* [Routing Graphs](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph) (RG): Supports any turn model based routing algorithm, routers can be programmed individually by user
 * [PMC Graph](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/PMC-Graph): calculates the PMC model for self testing of PEs on the chip, which results to Test Task Graph(TTG) Extraction that can be scheduled along side with the application.
 * [Reachability](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Reachability-Calculation): Supports reach-ability calculations based on NoCDepend methodology (for
   deterministic and adaptive, minimal and non minimal path routing algorithms). Also supports reach-ability calculation for network partitioning based on NoCDepend Methodology and routing based on the reachability calculations for partitioned network.
