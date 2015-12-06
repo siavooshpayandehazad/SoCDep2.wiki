@@ -2,7 +2,7 @@ Task Graph is a Directed Acyclic Graph (DAG), TG(V,E) where V is the set of task
 
 Nodes in task graph are representing tasks which have the following attributes:
 * WCET: Worst Case Execution Time (or in case of soft real time tasks just execution time)
-* Criticality: Tasks are divided into several classes. 
+* Criticality: Tasks are divided into several classes. (for more information about Gateways please refer to Hollstein, T.; Azad, S.P.; Kogge, T.; Niazmand, B., "Mixed-criticality NoC partitioning based on the NoCDepend dependability technique," in Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC), 2015 10th International Symposium on , vol., no., pp.1-8, June 29 2015-July 1 2015 doi: 10.1109/ReCoSoC.2015.7238094)
     * High critical tasks ('H'), 
     * Gateway To Critical ('GH'), 
     * Gateway to Non-Critical ('GNH'), 
