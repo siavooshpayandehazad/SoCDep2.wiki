@@ -1,4 +1,4 @@
-Task Graph (TG) is a directed acyclic graph implemented using networkx library (see https://networkx.github.io/).
+Task Graph is a Directed Acyclic Graph (DAG), TG(V,E) where V is the set of tasks in the application and E is a set of edges between tasks that represents dependency and precedence. This graph is implemented using networkx library (see https://networkx.github.io/).
 
 Nodes in task graph are representing tasks which have the following attributes:
 * WCET: Worst Case Execution Time (or in case of soft real time tasks just execution time)
