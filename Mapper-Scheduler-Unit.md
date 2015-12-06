@@ -1,4 +1,4 @@
-The tool provides some very primitive mapping/scheduling including:
+Mapper Scheduler Unit (MSU) Keeps models of the application as Task Graph (TG), Architecture as Architecture Graph(AG) and routing model as Routing Graph (RG). In cases that task clustering is involved, a Clustered Task Graph (CTG) model is also kept in MSU.  The tool provides some very primitive mapping/scheduling based on these models and information received from SHMU via System Health Map(SHM) Memory, including:
 
 * [Local search](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Local-Search), [Iterative local search](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Local-Search)
 * [Simulated Annealing](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Simulated-Annealing)
