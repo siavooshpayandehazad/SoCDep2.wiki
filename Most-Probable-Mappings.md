@@ -1,0 +1,1 @@
+SHMU can order MSU to perform mapping based on a fault configuration and store it for future use in a memory called "Most Probable Mappings". These mappings are supposed to be prepared for most probable mappings in near future. This means that instead of executing a mapping algorithm, MSU can only fetch and deploy the mapping configuration on system.
