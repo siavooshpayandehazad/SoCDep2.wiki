@@ -19,6 +19,7 @@ Schedule and Depend has the following features:
    * [PMC Graph](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/PMC-Graph): calculates the PMC model for self testing of PEs on the chip, which results to Test Task Graph(TTG) Extraction that can be scheduled along side with the application.
 * [System Health Monitoring Unit](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/System-Health-Monitoring-Unit) (SHMU) is responsible for tracking diagnosis information. The fault information (broken links, turns, nodes and also aging nodes) collected from the system provides SHMU with a holistic  view  of  system  components health  status. 
    * System Health Map (SHM): is a shared memory between SHMU and Mapper/Scheduler Unit (MSU) for passing information from SHMU to MSU.
+   * Fault Classification
 * Configurable via Graphical User Interface
 * [Visualizations](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Visualizations): The tool generates visualizations of graphs made during the process and mapping and scheduling results
 * Generates GSNoC and Noxim simulator readable traffic files
