@@ -12,8 +12,8 @@ Each node has the following attributes:
 * Region: string showing the region of the node:
    * 'H': high critical, 
    * 'L': low critical, 
-   * 'GH': gate to high critical, 
-   * 'GNH': gate to non critical region)
+   * 'GH': gate to high critical, <sup>1<sup>
+   * 'GNH': gate to non critical region <sup>1<sup> 
 
 Each directed edge is a tuple of (v,u), where v is the source and u is the sink node. Each link has the following attributes: 
 * Port:  a pair of ports that shows which port of source node is connected to which port of destination node
@@ -48,3 +48,6 @@ Each directed edge is a tuple of (v,u), where v is the source and u is the sink 
 ***
 ### Available Reports
 * DrawArchGraph: Draws AG using matplotlib's pyplot
+
+***
+<sup>1<sup>for more information about Gateways please refer to Hollstein, T.; Azad, S.P.; Kogge, T.; Niazmand, B., "Mixed-criticality NoC partitioning based on the NoCDepend dependability technique," in Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC), 2015 10th International Symposium on , vol., no., pp.1-8, June 29 2015-July 1 2015 doi: 10.1109/ReCoSoC.2015.7238094
