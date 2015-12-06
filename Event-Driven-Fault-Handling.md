@@ -1,1 +1,1 @@
-Event Driven Fault Handling
+Our simulator is equipped with a fault injector mechanism.
