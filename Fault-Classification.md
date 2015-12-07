@@ -1,2 +1,2 @@
-* Counter Threshold:
+* [[Counter Threshold]]
 * Machine Learning: 
