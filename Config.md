@@ -146,6 +146,8 @@ the temperature decreases with the following slope: -(SA_InitialTemp/SimulatedAn
 * MTTF: Mean time to failure in seconds have not used MTTF yet...
 * MTBF: Mean time between failures in seconds
 * SD4MTBF: standard deviation for Distribution of faults in a normal distribution with mean of MTBF
+* fault_counter_threshold: Threshold for the fault counter 
+* health_counter_threshold: Threshold for the health counter
 
 ***
 ### Network Partitioning Config
