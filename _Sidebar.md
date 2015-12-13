@@ -4,7 +4,9 @@
 * Nov 26th: Added Pybuilder as building tool
 * Nov 13th: We have the first version of Simulator up
 * Oct 16th: We have the webpage up, you can find it [here](http://siavooshpayandehazad.github.io/ScheduleAndDepend/).
-<!-- * Sep 27th: Added more cost function options and also swap move to clustering optimization
+
+<!--
+* Sep 27th: Added more cost function options and also swap move to clustering optimization
 * Sep 24th: Added more support for benchmark algorithms[pass -BENCHMARK plus 'idct' or 'fdct' to Main.py]
 * Sep 16th: Added Memory Usage Tracker
 * Sep 15th: Unit-testing module added [pass -UTEST as argument to Main.py]
@@ -13,4 +15,5 @@
 * Aug 14th: GUI(ver.1.0) is ready [pass '-GUI' as argument to Main.py]
 * Aug 6th: Added vertical link placement optimization 
 * Aug 4th: moved to python version 2.7.6
-* Aug 3rd: We have gone 3D -->
+* Aug 3rd: We have gone 3D 
+-->
