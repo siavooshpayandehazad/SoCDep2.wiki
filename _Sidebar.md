@@ -1,5 +1,6 @@
 **NEWS:**
 * Dec 13th: We have "OVER 9000" lines of code :fist: 
+* Dec 12th: Added ConfigParser support to project. 
 * Nov 26th: Added Pybuilder as building tool
 * Nov 13th: We have the first version of Simulator up
 * Oct 16th: We have the webpage up, you can find it [here](http://siavooshpayandehazad.github.io/ScheduleAndDepend/).
