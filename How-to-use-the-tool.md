@@ -16,3 +16,9 @@ If you add some new dependency, please add it in ConfigAndPackages/PackageFile i
 Run main.py
  * with no arguments: The configuration would be according to [Config](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Config) file. 
  * with '-GUI': Graphical User Interface would pop up for configuration. 
+ * with '-CONF': run using a configuration file (config parser is still under dev.)
+ * with '-UTEST': runs unit tests
+ * with '-BENCHMARK': downloads and runs benchmarks!
+
+***
+Make sure you have src/main/python added to your python paths!
