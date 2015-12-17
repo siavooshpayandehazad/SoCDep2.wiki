@@ -22,14 +22,16 @@ Edges in task graph are representing communication between tasks which have the 
 
 ***
 ### Available Functions
-* GenerateManualTG: Generates TG from lists specified by user in Config file
-* GenerateRandomTG: Generates Random dependent TG based on user specification in Config file
-* GenerateRandomIndependentTG: Generates Random independent TG based on user specification in Config file
-* FindSourceNodes: Takes a task graph and returns a list of source nodes
-* AssignDistance: 
-* GenerateTG: calls GenerateManualTG, GenerateRandomTG or GenerateRandomIndependentTG based on user specifications in Config file
-* CalculateMaxDistance: 
-* TasksCommunicationWeight: Returns a dictionary with task numbers as keys and total communication relevant to that task as value.
+* generate_manual_tg: Generates TG from lists specified by user in Config file
+* generate_random_tg: Generates Random dependent TG based on user specification in Config file
+* generate_random_independent_tg: Generates Random independent TG based on user specification in Config file
+* find_source_nodes: Takes a task graph and returns a list of source nodes
+* assign_distance: 
+* generate_tg: calls generate_manual_tg, generate_random_tg or generate_random_independent_tg based on user specifications in Config file
+* calculate_max_distance: 
+* tasks_communication_weight: Returns a dictionary with task numbers as keys and total communication relevant to that task as value.
+* generate_tg_from_xml: not available... in todo list
+* generate_tg_from_dot: Generates a TG from dot file
 
 ***
 ### Available Tests
@@ -37,9 +39,8 @@ Edges in task graph are representing communication between tasks which have the 
 
 ***
 ### Available Reports
-* ReportTaskGraph: reports TG in text format
-* DrawTaskGraph: Draws TG using matplotlib's pyplot
-
+* report_task_graph: reports TG in text format
+* draw_task_graph: Draws TG using matplotlib's pyplot
 
 
 ***
