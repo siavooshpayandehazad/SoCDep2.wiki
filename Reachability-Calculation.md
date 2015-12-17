@@ -7,16 +7,16 @@ Note: This method still works for X-Y or Y-X routing. Since it is based on a tur
 
 ***
 ###Available Functions
-* CalculateReachabilityWithRegions
-* ClearReachabilityCalculations
-* MergeRectangleWithNode
-* IsNodeInsideRectangle
-* MergeNodeWithRectangles
-* OptimizeReachabilityRectangles
+* calculate_reachability
 * IsDestinationReachableViaPort
 * IsDestReachableFromSource
 * HowManyPathsFromSource: returns number of simple paths from source to destination
-* CalculateReachability
+* OptimizeReachabilityRectangles
+* MergeNodeWithRectangles
+* is_node_inside_rectangle
+* MergeRectangleWithNode
+* ClearReachabilityCalculations
+* calculate_reachability_with_regions
 * ReachabilityMetric: returns the ratio of sum of number of number of paths to each nodes for each node to all possible reachable case (where each node can reach all other nodes)
 
 ***
