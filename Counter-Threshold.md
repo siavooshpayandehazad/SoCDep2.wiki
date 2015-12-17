@@ -1,3 +1,4 @@
+This approach is an easy software approach for fault classification in SHMU. 
 There are 3 types of counters:
 * Counting jobs being executed without faults we call these "health_counters"
 * Counting jobs being with fault(s) but being corrected "intermittent_counters"
