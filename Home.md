@@ -37,5 +37,8 @@ To set up the tool, please check: [User Manual](https://github.com/siavooshpayan
 This project is using GNU GENERAL PUBLIC LICENSE Version 2. enjoy.
 
 ***
+### Publications:
+
+***
 ###For developers
 Before hacking in, please read the [Coding Guidelines](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Coding-Guidelines).
