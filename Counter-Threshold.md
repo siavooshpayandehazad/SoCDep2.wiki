@@ -9,9 +9,9 @@ there are three threshold values associated with these counters:
 * intermittent_threshold
 * fault_threshold
 
-As soon as health_counter for a component reaches health_threshold. all the counters for that component would be reset and the memory location would be freed. If intermittent_counter of a component reaches intermittent_threshold, the component would be declared intermittent and would be added to intermittent_components list. If fault_counters for a component reaches the fault_threshold, the component would be declared dead and would be added to dead_components list. As long as the component is not registered in intermittent_counters or fault_counters the health_counter will not be registered and increased. The main idea here is to add dynamic re-use of the same memory location for different components upon release from one component and reduce the memory size.
+As soon as health_counter for a component reaches health_threshold. all the counters for that component would be reset and the memory location would be freed. If "intermittent_counter" of a component reaches intermittent_threshold, the component would be declared intermittent and would be added to "intermittent_components" list. If fault_counters for a component reaches the "fault_threshold", the component would be declared dead and would be added to "dead_components" list. As long as the component is not registered in intermittent_counters or fault_counters the health_counter will not be registered and increased. The main idea here is to add dynamic re-use of the same memory location for different components upon release from one component and reduce the memory size.
 
-To detect the presense of a packet, SHMU uses the Scheduling information which is available for SHMU. In case of fault free an execution of a scheduled task, the Health-Counter would be increased else the other counters would be triggered.
+To detect the presence of a packet, SHMU uses the Scheduling information which is available for SHMU. In case of fault free and execution of a scheduled task, the "Health-Counter" would be increased else the other counters would be triggered.
 
-We can generate these counters for Routers internal circuits, links and processing elements. There is one switch for each of these choices in Config file.
+We can generate these counters for routers internal circuits, links and processing elements. There is one switch for each of these choices in Config file.
 
