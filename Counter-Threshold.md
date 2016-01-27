@@ -19,6 +19,8 @@ We can generate these counters for routers internal circuits, links and processi
 
 ### Visualizations
 The Counters values are visualized in the "Counter_Threshold_Viz" in "GraphDrawings" directory. An example of this visualization for a 3X3 mesh network is shown bellow (with threshold configuration of 4,2,2):
-![](https://cloud.githubusercontent.com/assets/6337603/12609514/e2089ac0-c4ea-11e5-8853-139169cee0b5.png)
+
+<img src="https://cloud.githubusercontent.com/assets/6337603/12610156/d512baa4-c4ee-11e5-9d4d-afba7540fb77.png" width="400">
+
 For each component in the system the values of the counters are shown at each time stamp. The green values represent health counters and blue and red graphs represent the intermittent and fault counters respectively. each spike in the figure shows an overflow which results in counters reset. 
  
