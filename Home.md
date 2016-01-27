@@ -38,7 +38,7 @@ This project is using GNU GENERAL PUBLIC LICENSE Version 2. enjoy.
 
 ***
 ### Publications:
-* Siavoosh Payandeh Azad, Behrad Niazmand, Jaan Raik, Gert Jervan and Thomas Hollstein; "Holistic Approach for Fault-Tolerant Network-on-Chip based Many-Core Systems", DreamClound Workshop, HiPEAC 2016
+* [Siavoosh Payandeh Azad, Behrad Niazmand, Jaan Raik, Gert Jervan and Thomas Hollstein; "Holistic Approach for Fault-Tolerant Network-on-Chip based Many-Core Systems", DreamClound Workshop, HiPEAC 2016](http://arxiv.org/pdf/1601.07089v1.pdf)
 
 ***
 ###For developers
