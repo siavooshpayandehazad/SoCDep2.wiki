@@ -1,5 +1,7 @@
-This approach is an easy software approach for fault classification in SHMU.
-There are 3 types of counters:
+This approach is an easy software approach for fault classification in SHMU based on the following paper: 
+ "A Fault Prediction Module for a  Fault Tolerant NoC Operation" by Silveira, J.; Bodin, M.; Ferreira, J.M.; Cadore Pinheiro, A.; Webber, T.; Marcon, C.
+
+We have modified the approach to be implemented in software. We assume that on each link we have a single error correction scheme for our links. We consider 3 types of counters:
 * Counting jobs being executed without faults we call these "health_counters"
 * Counting jobs being with fault(s) but being corrected "intermittent_counters"
 * Counting jobs being with faults but not being corrected "fault_counters"
@@ -15,6 +17,7 @@ To detect the presence of a packet, SHMU uses the Scheduling information which i
 
 We can generate these counters for routers internal circuits, links and processing elements. There is one switch for each of these choices in Config file.
 
+### Visualizations
 The Counters values are visualized in the "Counter_Threshold_Viz" in "GraphDrawings" directory. An example of this visualization for a 3X3 mesh network is shown bellow (with threshold configuration of 4,2,2):
 ![](https://cloud.githubusercontent.com/assets/6337603/12609514/e2089ac0-c4ea-11e5-8853-139169cee0b5.png)
 For each component in the system the values of the counters are shown at each time stamp. The green values represent health counters and blue and red graphs represent the intermittent and fault counters respectively. each spike in the figure shows an overflow which results in counters reset. 
