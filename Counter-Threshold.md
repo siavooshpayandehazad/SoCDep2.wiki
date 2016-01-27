@@ -15,3 +15,7 @@ To detect the presence of a packet, SHMU uses the Scheduling information which i
 
 We can generate these counters for routers internal circuits, links and processing elements. There is one switch for each of these choices in Config file.
 
+The Counters values are visualized in the "Counter_Threshold_Viz" in "GraphDrawings" directory. An example of this visualization for a 3X3 mesh network is shown bellow (with threshold configuration of 4,2,2):
+![](https://cloud.githubusercontent.com/assets/6337603/12609514/e2089ac0-c4ea-11e5-8853-139169cee0b5.png)
+For each component in the system the values of the counters are shown at each time stamp. The green values represent health counters and blue and red graphs represent the intermittent and fault counters respectively. each spike in the figure shows an overflow which results in counters reset. 
+ 
