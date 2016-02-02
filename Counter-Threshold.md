@@ -41,7 +41,7 @@ In our modification of the implementation we introduce the following general arc
 
 As represented above, instead of having redundant hardware within the Router element we redirect all wires to an on chip SHMU unit. The most straight forward implementation of such an architecture involves such redirection as mentioned earlier, ie. all wires from all links, which are NE, CE and DE are redirected to the SHMU. A more specific visualization is given below.
 
-https://cloud.githubusercontent.com/assets/9991252/12756884/61beaa6e-c9de-11e5-8060-d8e72fdb1d91.png
+![all_wire_shmu](https://cloud.githubusercontent.com/assets/9991252/12756884/61beaa6e-c9de-11e5-8060-d8e72fdb1d91.png)
 
 Although this is a straight forward implementation, it does not necessarily mean it is the best possible solution. As evident, there are many such lines drawn to the SHMU. Minimization of the NE line or not keeping track of the health_threshold value is the next option. However it can be inferred that such a design decision requires more sophistication in the SHMU module. The SHMU module would now need to keep track or deduce NE or rather health_threshold values. This invokes additional overhead such as memory into the SHMU module. The design  of such an architecture is as below.
 
