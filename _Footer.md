@@ -1,1 +1,1 @@
-Copyright (C) 2015 Siavoosh Payandeh Azad
+© 2016 Siavoosh Payandeh Azad, behrad Niazmand, René Pihlak, Nevin George
