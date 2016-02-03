@@ -1,1 +1,1 @@
-© 2016 Siavoosh Payandeh Azad, behrad Niazmand, René Pihlak, Nevin George
+© 2016 Siavoosh Payandeh Azad, Behrad Niazmand, René Pihlak, Nevin George
