@@ -57,6 +57,7 @@ Now, the parameters for efficiency is such SHMU designs are co-related to the li
 
 <img src="https://cloud.githubusercontent.com/assets/9991252/12756891/6bde6e44-c9de-11e5-8fd8-257fb7c7fcc3.png" width="400">
 
+#### 4th Case: Change the Transitions:
 on top of this, we can have different transitions between these states:
 
 <img src="https://cloud.githubusercontent.com/assets/6337603/12847018/015c7dee-cc19-11e5-895d-716e576015eb.png" width="400">
