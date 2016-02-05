@@ -56,3 +56,7 @@ Minimization of the NE line or not keeping track of the health_threshold value i
 Now, the parameters for efficiency is such SHMU designs are co-related to the lines drawn into the SHMU. A tricky yet, very plausible design would be to use a shared local unit among routers, where previously routed information is now routed to a local shared unit residing say commonly between 4 routers. The abstract design of such an implementation is as given:
 
 <img src="https://cloud.githubusercontent.com/assets/9991252/12756891/6bde6e44-c9de-11e5-8fd8-257fb7c7fcc3.png" width="400">
+
+on top of this, we can have different transitions between these states:
+
+<img src="https://cloud.githubusercontent.com/assets/6337603/12847018/015c7dee-cc19-11e5-895d-716e576015eb.png" width="400">
