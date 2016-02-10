@@ -26,5 +26,5 @@ For each component in the system the values of the counters are shown at each ti
 
 [Counter-Threshold Architecture Exploration] (https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/CT-Architecture-Exploration) 
 
-[Counter-Threshold State Machine Exploration]
+[[Counter-Threshold State Machine Exploration]]
 
