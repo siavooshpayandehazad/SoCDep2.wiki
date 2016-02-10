@@ -24,7 +24,7 @@ The Counters values are visualized in the "Counter_Threshold_Viz" in "GraphDrawi
 
 For each component in the system the values of the counters are shown at each time stamp. The green values represent health counters and blue and red graphs represent the intermittent and fault counters respectively. each spike in the figure shows an overflow which results in counters reset. 
  
-### Architecture and Possible Explorations
+### Architecture Explorations
 
 The method described in "A Fault Prediction Module for a Fault Tolerant NoC Operation" is described in the following block diagram:
 
