@@ -26,7 +26,5 @@ For each component in the system the values of the counters are shown at each ti
 
 [Counter-Threshold Architecture Exploration] (https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/CT-Architecture-Exploration) 
 
-#### State Transitions:
-on top of this, we can have different transitions between these states:
+[Counter-Threshold State Machine Exploration]
 
-<img src="https://cloud.githubusercontent.com/assets/6337603/12847018/015c7dee-cc19-11e5-895d-716e576015eb.png" width="400">
