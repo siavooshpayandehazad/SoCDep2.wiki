@@ -30,7 +30,7 @@ For each component in the system the values of the counters are shown at each ti
 ### Design Explorations:
 In Here we are conducting two main design explorations:
 
-* [Counter-Threshold Architecture Exploration] (https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/CT-Architecture-Exploration) 
+* [CT Architecture Exploration] (https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/CT-Architecture-Exploration) 
 
-* [[Counter-Threshold State Machine Exploration]]
+* [[CT State Machine Exploration]]
 
