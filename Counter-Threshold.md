@@ -18,13 +18,19 @@ To detect the presence of a packet, SHMU uses the Scheduling information which i
 We can generate these counters for routers internal circuits, links and processing elements. There is one switch for each of these choices in Config file.
 
 ### Visualizations
-The Counters values are visualized in the "Counter_Threshold_Viz" in "GraphDrawings" directory. An example of this visualization for a 3X3 mesh network is shown bellow (with threshold configuration of 4,2,2):
 
-<img src="https://cloud.githubusercontent.com/assets/6337603/12610156/d512baa4-c4ee-11e5-9d4d-afba7540fb77.png" width="400">
+<img src="https://cloud.githubusercontent.com/assets/6337603/12610156/d512baa4-c4ee-11e5-9d4d-afba7540fb77.png" width="400" align="right">
+
+
+The Counters values are visualized in the "Counter_Threshold_Viz" in "GraphDrawings" directory. An example of this visualization for a 3X3 mesh network is shown bellow (with threshold configuration of 4,2,2):
 
 For each component in the system the values of the counters are shown at each time stamp. The green values represent health counters and blue and red graphs represent the intermittent and fault counters respectively. each spike in the figure shows an overflow which results in counters reset. 
 
-[Counter-Threshold Architecture Exploration] (https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/CT-Architecture-Exploration) 
 
-[[Counter-Threshold State Machine Exploration]]
+### Design Explorations:
+In Here we are conducting two main design explorations:
+
+* [Counter-Threshold Architecture Exploration] (https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/CT-Architecture-Exploration) 
+
+* [[Counter-Threshold State Machine Exploration]]
 
