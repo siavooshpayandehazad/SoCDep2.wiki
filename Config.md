@@ -1,4 +1,5 @@
 ### Program  Config
+* enable_simulator: if True it enables simulator run
 * ProgramRunTime: Defines how long the program should run (in seconds) after the system is set up. This setting along with the MTBF, would define roughly how many faults you will receive during run time 
 * DebugInfo: enables basic info reporting on console  
 * DebugDetails: enables detailed report in the console  
