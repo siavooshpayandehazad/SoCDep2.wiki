@@ -2,12 +2,12 @@ This area focuses more on the implementation of the SHMU itself. We start system
 
 NB : Please note current implementation focus only on link defects.
 
-#### State Transitions:
+### State Transitions:
 
 The SHMU can be used to detect transition from Healthy to Intermittent to Faulty based on NE,CE and DE values. For transition to another state there  are necessary threshold values that certain counters(counters keeping track of NE, CE and DE) must attain. Upon immediate arrival in a state there is a reset of all such counters within. ie upon reaching thresholds.
 
 
-##1. DRNR - Direct,Remain,Non Recyclable type state transition
+####1. DRNR - Direct,Remain,Non Recyclable type state transition
 
 ![State1](https://cloud.githubusercontent.com/assets/9991252/13131745/5a147806-d5f6-11e5-8f2d-ba51a57d4791.png)
 
@@ -15,28 +15,28 @@ Here the idea is that once there is a transition to the faulty state there is no
 
 Starting from H (Healthy) if CE attains CET , that is , if Corrected Errors attain a certain Corrected Error threshold the state transitions from Healthy to Intermittent State, and by default resetting all counters. Other wise if DET is attained, that is the Detected Error Threshold,there is a direct jump to faulty, with no chance of coming back. However the transition to Intermittent is not permanent. Upon reaching a certain No Error Threshold,NET, the system is recycled to the Healthy state. Re-iterating this design only recycles intermittent state, variables.
 
-##2. IJNR - Indirect,Jump,Non Recyclable type State Transistion
+####2. IJNR - Indirect,Jump,Non Recyclable type State Transition
 
 ![State2](https://cloud.githubusercontent.com/assets/9991252/13131751/5f184170-d5f6-11e5-82d3-59f289a6edca.png)
 
-##3. DRR - Direct, Remain, (gradual) Recylce type State Transition
+####3. DRR - Direct, Remain, (gradual) Recycle type State Transition
 ![State3](https://cloud.githubusercontent.com/assets/9991252/13131761/64f532ec-d5f6-11e5-90f4-feae14a0f5dd.png)
 
-##4. DJN - Direct, Jump, Non Recyclable type State Transition
+####4. DJN - Direct, Jump, Non Recyclable type State Transition
 ![State4](https://cloud.githubusercontent.com/assets/9991252/13131765/66d4b7d6-d5f6-11e5-8fb4-e6a8d35207f2.png)
 
-##5. DJR - Direct, Jump, (gradual) Recycle type State Transition
+####5. DJR - Direct, Jump, (gradual) Recycle type State Transition
 ![State5](https://cloud.githubusercontent.com/assets/9991252/13131767/68d7c820-d5f6-11e5-84ea-27a1a79416b4.png)
 
 ### FSM Implementation of the State Diagram Designs
 
-##1. Implementation Blocks are visibly same for State Diagrams 1 and 3
+####1. Implementation Blocks are visibly same for State Diagrams 1 and 3
 ![fsm1_3](https://cloud.githubusercontent.com/assets/9991252/13131774/75d73678-d5f6-11e5-88ac-58f9fa1f7ec7.png)
 
-##2. Implementation FSM for State Diagram 2
+####2. Implementation FSM for State Diagram 2
 ![fsm2](https://cloud.githubusercontent.com/assets/9991252/13131777/77819c52-d5f6-11e5-8c28-46e5e8bb02b2.png)
 
-##3. Implementation FSM for  State Diagram 4 and 5
+####3. Implementation FSM for  State Diagram 4 and 5
 ![fsm4_5](https://cloud.githubusercontent.com/assets/9991252/13131778/791629a2-d5f6-11e5-8ddf-75670ac1dbb0.png)
 
 
