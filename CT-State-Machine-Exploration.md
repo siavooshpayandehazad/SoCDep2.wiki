@@ -23,14 +23,25 @@ Starting from H (Healthy) if CE attains CET , that is , if Corrected Errors atta
 
 ![State2](https://cloud.githubusercontent.com/assets/9991252/13131751/5f184170-d5f6-11e5-82d3-59f289a6edca.png)
 
+Here the 'Indirect' refers to the fact that there is no direct transition from Healthy to Faulty State. There is only a gradual decline. The 'Jump' indicates that Intermittent is transitions to Faulty for CE values as well. The 'Non recyclable' term indicates the trapping of the faulty state permanently. As description for the first  diagram transitions follow same behaviour from say Healthy if chosen as the starting point.
+
 ####3. DRR - Direct, Remain, (gradual) Recycle type State Transition
 ![State3](https://cloud.githubusercontent.com/assets/9991252/13131761/64f532ec-d5f6-11e5-90f4-feae14a0f5dd.png)
+
+'Direct' again here refers to the nature of the transition possibility from healthy to faulty directly. 'Remain' indicates the nature of the Intermittent state to remain as is, when CET is attained. The 'Recycle' indicates there is a possibility of Faulty to return back to Health, but gradually via Intermittent only. So there is not any direct recycle but gradual recylce.
 
 ####4. DJN - Direct, Jump, Non Recyclable type State Transition
 ![State4](https://cloud.githubusercontent.com/assets/9991252/13131765/66d4b7d6-d5f6-11e5-8fb4-e6a8d35207f2.png)
 
+ Again the rules apply.
+'Direct' refers to the direct transition possibility of Healthy to Faulty. The 'Jump' indicates the possibility of Intermittent to transition to Faulty upon CE. (Jump is in relation with CE.Occurrence of DET must already be transitioning to faulty. 'Non Recyclable' indicates the incapability of escaping the faulty state.
+
+
 ####5. DJR - Direct, Jump, (gradual) Recycle type State Transition
 ![State5](https://cloud.githubusercontent.com/assets/9991252/13131767/68d7c820-d5f6-11e5-84ea-27a1a79416b4.png)
+
+This state has all possibilities. 'Direct' ensures the jump from healthy directly to faulty, upon receipt of set Threshold values. 'Jump' indicates the nature of Intermittent state,especially in response to CE, and in this design will transition to faulty. The 'Recycle' enables gradual recycle to Intermittent and further Healthy from the Faulty states with appropriate threshold values. 
+
 
 ### FSM Implementation of the State Diagram Designs
 
