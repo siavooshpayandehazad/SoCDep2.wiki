@@ -45,7 +45,9 @@ This state has all possibilities. 'Direct' ensures the jump from healthy directl
 
 ### FSM Implementation of the State Diagram Designs
 
-The following descriptions give a precursor to actual VHDL implementations. NE, CE and DE are drawn and fed to respective counters such as NC,CEC and DEC (No Error Counter, Corrected Error Counter and Detected Error Counter). The counters then are compared to threshold values such as Threshold values, with Comparator blocks. For instance the NC/ No Error Counter is compared for NET, perhaps for a transition back from Intermittent to Healthy state. All these are then fed to the main FSM.
+The following descriptions give a precursor to actual VHDL implementations. NE, CE and DE are drawn and fed to respective counters such as NC,CEC and DEC (No Error Counter, Corrected Error Counter and Detected Error Counter). The counters then are compared to threshold values such as NET/CET/DE Threshold values, with Comparator blocks. For instance the NC/ No Error Counter is compared for NET, perhaps for a transition back from Intermittent to Healthy state. All these are then fed to the main FSM. The main FSM keeps track of the actual transition of states between Healthy, Intermittent and Faulty.
+
+Although differences of the State Diagram designs are not much visible in an FSM implementation, certain differences still remain. Similar designs have been clubbed together for convenience.
 
 ####1. Implementation Blocks are visibly same for State Diagrams 1 and 3
 ![fsm1_3](https://cloud.githubusercontent.com/assets/9991252/13131774/75d73678-d5f6-11e5-88ac-58f9fa1f7ec7.png)
