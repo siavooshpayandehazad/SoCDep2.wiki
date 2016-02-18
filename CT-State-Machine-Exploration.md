@@ -13,6 +13,10 @@ The SHMU can be used to detect transition from Healthy to Intermittent to Faulty
 
 Here the idea is that once there is a transition to the faulty state there is no recycling or reuse of that component. We tend to never reuse. 
 
+'Direct' indicates a direct transition from a Healthy state into Faulty state is Possible.
+'Remain' indicates the response of Intermittent state to CET, in this case remaining in same state
+'Non Recyclable' - refers to the fact that once faulty state attained there is no recycle or change in state. Permanent fault is registered. 
+
 Starting from H (Healthy) if CE attains CET , that is , if Corrected Errors attain a certain Corrected Error threshold the state transitions from Healthy to Intermittent State, and by default resetting all counters. Other wise if DET is attained, that is the Detected Error Threshold,there is a direct jump to faulty, with no chance of coming back. However the transition to Intermittent is not permanent. Upon reaching a certain No Error Threshold,NET, the system is recycled to the Healthy state. Re-iterating this design only recycles intermittent state, variables.
 
 ####2. IJNR - Indirect,Jump,Non Recyclable type State Transition
