@@ -1,4 +1,5 @@
 **NEWS:**
+* Feb 19th: We set up our slack here: scheduleanddepend.slack.com
 * Dec 22nd: We can run the simulator directly from an input mapping file. 
 * Dec 15th: Our "Holistic Approach for Fault-Tolerant Network-on-Chip based Many-Core Systems" paper got accepted at [DreamCloud 2016](http://www.dreamcloud-project.org/).
 * Dec 13th: We have "OVER 9000" lines of code :fist: 
