@@ -8,13 +8,3 @@ The mapping algorithm (NMAP) uses minimum-path routing between the cores in the 
 1. An initialization phase, in which the initial mapping is performed.
 2. Afterwards, the minimum path computations are done.
 3. In the last phase, the initial solution is improved iteratively by pair-wise swapping the vertices of the graph and using invoking the second phase for each pair of mesh nodes.
-
-***
-### Available Functions
-
-***
-### Available Tests
-
-
-***
-### Available Reports
