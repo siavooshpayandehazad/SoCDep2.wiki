@@ -17,25 +17,3 @@ And following methods:
 * AddCurrentMappingToMPM: Adds The current mapping of the system to a dictionary called MPM, the key would be the fault configuration of the system 
 * CleanMPM: Clears MPM
 * UpdateNodeTemp: Updates temperature of the node.
-
-***
-###Available Functions
-* ApplyInitialFaults
-* RandomFaultGeneration
-* GenerateFaultConfig
-* ApplyFaultEvent
-
-***
-###Available Tests
-* TestSHM: Includes the following tests (can be used separately):
- * TestBreaking:
- * TestRestore: 
- * TestAging:
-
-***
-###Available Reports
-* Report_NoC_SystemHealthMap
-* DrawSHM
-* ReportTheEvent
-* ReportMPM
-* DrawTempDistribution
