@@ -42,21 +42,3 @@ And then the user can push the turns for each router by the following structure:
 These would be the allowed turns on router 0. The path to file should be specified in Config file by setting RoutingFilePath properly.
 
 **Important note:** If the user doesn't specify the turns for a router, the router can NOT route any turn and only strait paths would be available and also paths from inputs to local.
-
-
-***
-###Available Functions
-* GenerateNoCRouteGraph: Generates RG based on the user's turn model preference in Config file
-* GenerateNoCRouteGraphFromFile: Generates RG based on the RouteFile which is fed to the tool by user
-* ReportTurnModel: Reports the turn model chosen by user in Config file
-* UpdateNoCRouteGraph: Removes/adds a turn or link from/to RG. 
-* FindRouteInRouteGraph: finds the possible paths from a node in RG to another node in RG. Used for routing.
-* ReturnMinimalPaths: Used for finding minimal path routes in routing graphs. 
-
-
-***
-###Available Tests
-
-***
-###Available Reports
-* draw_rg: Draws RG for 2D and 3D topologies using matplotlib's pyplot
