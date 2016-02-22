@@ -13,6 +13,12 @@
 If you add some new dependency, please add it in ConfigAndPackages/PackageFile in ImportModules list. We have a used Pybuilder (http://pybuilder.github.io/) as build tool. 
 
 ***
+For Detailed Documentation:
+ * Install Doxygen
+ * navigate to doc folder
+ * run in terminal: `doxygen doxygen_configfile`
+
+***
 Run main.py
  * with no arguments: The configuration would be according to [Config](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Config) file. 
  * with '-GUI': Graphical User Interface would pop up for configuration. 
@@ -21,4 +27,4 @@ Run main.py
  * with '-BENCHMARK': downloads and runs benchmarks!
 
 ***
-Make sure you have src/main/python added to your python paths!
+**Important Note:** Make sure you have src/main/python added to your python paths!
