@@ -4,27 +4,3 @@ In our tool, we are using [Routing Graph](https://github.com/siavooshpayandehaza
 
 Note: This method still works for X-Y or Y-X routing. Since it is based on a turn model, but does not support minimal path adaptive routings at the moment.
 
-
-***
-###Available Functions
-* calculate_reachability
-* IsDestinationReachableViaPort
-* IsDestReachableFromSource
-* HowManyPathsFromSource: returns number of simple paths from source to destination
-* OptimizeReachabilityRectangles
-* MergeNodeWithRectangles
-* is_node_inside_rectangle
-* MergeRectangleWithNode
-* ClearReachabilityCalculations
-* calculate_reachability_with_regions
-* ReachabilityMetric: returns the ratio of sum of number of number of paths to each nodes for each node to all possible reachable case (where each node can reach all other nodes)
-
-***
-###Available Tests
-* ReachabilityTest:
-
-***
-###Available Reports
-* ReportGSNoCFriendlyReachabilityInFile
-* ReportReachability
-* ReportReachabilityInFile
