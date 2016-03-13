@@ -1,4 +1,5 @@
 **NEWS:**
+* March 13th: Started generating latex graphs
 * March 5th: We have Simulated Annealing for Vertical Link Placement
 * Feb 22nd: Added Doxygen support for documentation generation. 
 * Feb 20th: to talk to us on our gitter, click [here](https://gitter.im/siavooshpayandehazad/ScheduleAndDepend). :phone: 
