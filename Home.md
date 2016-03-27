@@ -15,6 +15,8 @@ Schedule and Depend has the following features:
       * supports: Ring,Line, 2D Mesh, 2D Torus and 3DMesh topologies
       * supports [[vertical link placement optimization]] based on reachability metrics to maximize reachability in network
    * [Routing Graphs](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Routing-Graph) (RG): Supports any turn model based routing algorithm, routers can be programmed individually by user.
+     * Enumerating Turn models for 2D and 3D routing
+        * [[2D turn models]]
    * [Reachability](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/Reachability-Calculation): Supports reach-ability calculations based on NoCDepend methodology (for deterministic and adaptive, minimal and non minimal path routing algorithms). Also supports reach-ability calculation for network partitioning based on NoCDepend Methodology and routing based on the reachability calculations for partitioned network.
    * [PMC Graph](https://github.com/siavooshpayandehazad/ScheduleAndDepend/wiki/PMC-Graph): calculates the PMC model for self testing of PEs on the chip, which results to Test Task Graph(TTG) Extraction that can be scheduled along side with the application.
    * [[Most Probable Mappings]]
