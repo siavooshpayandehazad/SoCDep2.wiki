@@ -10,7 +10,7 @@
 * Dec 12th: Added ConfigParser support to project. 
 * Nov 26th: Added Pybuilder as building tool
 * Nov 13th: We have the first version of Simulator up
-* Oct 16th: We have the webpage up, you can find it [here](http://siavooshpayandehazad.github.io/socdep2/).
+* Oct 16th: We have the webpage up, you can find it [here](http://siavooshpayandehazad.github.io/SoCDep2/).
 
 <!--
 * Sep 27th: Added more cost function options and also swap move to clustering optimization
