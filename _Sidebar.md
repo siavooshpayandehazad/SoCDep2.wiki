@@ -2,15 +2,15 @@
 * March 13th: Started generating latex graphs
 * March 5th: We have Simulated Annealing for Vertical Link Placement
 * Feb 22nd: Added Doxygen support for documentation generation. 
-* Feb 20th: to talk to us on our gitter, click [here](https://gitter.im/siavooshpayandehazad/ScheduleAndDepend). :phone: 
-* Feb 19th: We set up our slack here: scheduleanddepend.slack.com
+* Feb 20th: to talk to us on our gitter, click [here](https://gitter.im/siavooshpayandehazad/socdep2). :phone: 
+* Feb 19th: We set up our slack here: socdep2.slack.com
 * Dec 22nd: We can run the simulator directly from an input mapping file. 
 * Dec 15th: Our "Holistic Approach for Fault-Tolerant Network-on-Chip based Many-Core Systems" paper got accepted at [DreamCloud 2016](http://www.dreamcloud-project.org/).
 * Dec 13th: We have "OVER 9000" lines of code :fist: 
 * Dec 12th: Added ConfigParser support to project. 
 * Nov 26th: Added Pybuilder as building tool
 * Nov 13th: We have the first version of Simulator up
-* Oct 16th: We have the webpage up, you can find it [here](http://siavooshpayandehazad.github.io/ScheduleAndDepend/).
+* Oct 16th: We have the webpage up, you can find it [here](http://siavooshpayandehazad.github.io/socdep2/).
 
 <!--
 * Sep 27th: Added more cost function options and also swap move to clustering optimization
