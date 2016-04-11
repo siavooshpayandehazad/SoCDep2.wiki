@@ -1,6 +1,8 @@
-<img src="https://cloud.githubusercontent.com/assets/6337603/8888311/3f38a1c6-32b1-11e5-8070-ecc212872d22.png" width="400" align="right">
+<img src="https://cloud.githubusercontent.com/assets/6337603/14418625/cacaca68-ffc8-11e5-962d-f59383848a74.png">
 
+<img src="https://cloud.githubusercontent.com/assets/6337603/8888311/3f38a1c6-32b1-11e5-8070-ecc212872d22.png" width="400" align="right">
 Welcome to the **SoC** **Dep**endable application **Dep**loyment (SoCDep²) wiki! This program has been developed to test some basic dependability mechanisms on NoCs (and later on expanded to more general systems). The block diagram of the system in progress is shown in the figure on the right.
+
 
 ***
 ### Features:
