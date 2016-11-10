@@ -2,6 +2,14 @@ This area focuses more on the implementation of the SHMU itself. We start system
 
 NB : Please note current implementation focus only on link defects.
 
+CT - Counter Threshold
+NE - No Error
+CE - Corrected Error ( with hamming codes)
+DE - Detected Error
+NET - No Error Threshold
+CET - Corrected Error Threshold
+DET - Detected Error Threshold
+
 ### State Transitions:
 
 The SHMU can be used to detect transition from Healthy to Intermittent to Faulty based on NE,CE and DE values. For transition to another state there  are necessary threshold values that certain counters(counters keeping track of NE, CE and DE) must attain. Upon immediate arrival in a state there is a reset of all such counters within. ie upon reaching thresholds.
