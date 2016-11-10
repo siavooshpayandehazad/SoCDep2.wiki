@@ -2,13 +2,21 @@ This area focuses more on the implementation of the SHMU itself. We start system
 
 NB : Please note current implementation focus only on link defects.
 
-CT - Counter Threshold
-NE - No Error
-CE - Corrected Error ( with hamming codes)
-DE - Detected Error
-NET - No Error Threshold
-CET - Corrected Error Threshold
-DET - Detected Error Threshold
+#####Abbr: 
+CT - Counter Threshold 
+
+NE - No Error 
+
+CE - Corrected Error ( with hamming codes) 
+
+DE - Detected Error 
+
+NET - No Error Threshold 
+
+CET - Corrected Error Threshold 
+
+DET - Detected Error Threshold 
+
 
 ### State Transitions:
 
