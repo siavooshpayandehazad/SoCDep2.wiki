@@ -42,6 +42,7 @@ This project is using GNU GENERAL PUBLIC LICENSE Version 2. enjoy.
 ***
 ### Publications:
 * [Siavoosh Payandeh Azad, Behrad Niazmand, Jaan Raik, Gert Jervan and Thomas Hollstein; "Holistic Approach for Fault-Tolerant Network-on-Chip based Many-Core Systems", DreamClound Workshop, HiPEAC 2016](http://arxiv.org/pdf/1601.07089v1.pdf)
+* [Siavoosh Payandeh Azad, Behrad Niazmand, Peeter Ellervee,Jaan Raik, Gert Jervan, Thomas Hollstein; "SoCDep2: A framework for dependable task deployment on many-core systems under mixed-criticality constraints" ReCoSoC 2016](http://ieeexplore.ieee.org/document/7533903/)
 
 ***
 ###For developers
